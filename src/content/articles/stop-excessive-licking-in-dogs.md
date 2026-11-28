@@ -5,6 +5,17 @@ publishDate: 2026-08-12
 keywords: ["stop excessive dog licking", "why does my dog lick so much", "dog licking behavior training"]
 offerKey: "primary"
 category: "Behavior Problems"
+faqs:
+  - question: "Why does my dog lick their paws so much?"
+    answer: "Common reasons include allergies, dry or irritated skin, something stuck between the toes, pain, or boredom and stress. Look for redness, swelling, odor, or limping. Frequent paw licking is worth a vet visit before you treat it as only a habit."
+  - question: "Does winter road salt make dogs lick their paws?"
+    answer: "It can. De-icing salt and chemicals can irritate paw pads, and dogs may lick them off. Wipe paws with a damp cloth after winter walks and keep salt out of reach. If pads crack, bleed, or your dog limps, ask your vet."
+  - question: "My dog licks the air or the floor. Is that a behavior problem?"
+    answer: "Sometimes it is linked to nausea, stomach upset, mouth pain, or other medical issues, so a vet check is the first step, especially if it is new. If medical causes are ruled out, stress or a compulsive habit may be involved."
+  - question: "Is a lick mat good for a dog that licks a lot?"
+    answer: "A lick mat can give a dog a calm, acceptable way to lick, which helps with boredom and stress. It does not treat allergies or pain, so use it alongside a vet check, not instead of one."
+  - question: "When is licking an emergency?"
+    answer: "Contact your vet promptly if licking causes open sores, bleeding, or hair loss, if your dog licks one spot nonstop, or if it comes with vomiting, a swollen belly, restlessness, or not eating. These can be signs of something that needs care quickly."
 ---
 
 A little licking is completely normal dog behavior. Excessive, repetitive licking — of paws, surfaces, the air, or people — is worth paying attention to, because it can be behavioral, medical, or both.
@@ -19,6 +30,8 @@ Persistent paw licking, skin licking, or air licking can stem from allergies, ga
 2. **Anxiety or stress relief.** Licking can be self-soothing. Identify the trigger (isolation, loud noises, new environments) and address it directly, rather than only the licking itself.
 3. **Attention-seeking.** If licking people reliably gets a reaction (even a "no!"), it's being reinforced. Redirect calmly to a toy and reward calm, non-licking greetings instead.
 4. **Learned habit.** For well-established licking habits with no medical or clear emotional driver, redirect to an appropriate chew or lick mat, and reward calm alternative behaviors consistently.
+
+If licking happens mostly when your dog is left alone, read our [separation anxiety training tips](../separation-anxiety-training-tips/). For a dog that seems under-stimulated, our guide to [exercise and dog training](../exercise-and-dog-training/) shows how to meet their needs first.
 
 ## Step-by-Step Redirection Plan
 
