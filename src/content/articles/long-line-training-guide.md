@@ -5,6 +5,17 @@ publishDate: 2026-08-28
 keywords: ["how to use a long line for dog training", "long line recall training", "dog training lead guide"]
 offerKey: "primary"
 category: "Obedience & Commands"
+faqs:
+  - question: "How long should a long line be for recall training?"
+    answer: "For most recall practice, 15 to 20 feet is easy to handle. Longer lines of 30 feet or more suit open fields but tangle more easily. Choose a length you can manage safely."
+  - question: "Should I attach a long line to a collar or a harness?"
+    answer: "A well-fitted back-clip harness is usually safer, because a dog that hits the end of a long line at speed can put a lot of force on the neck. Never attach a long line to a choke or prong collar."
+  - question: "Can I use a long line in snow, mud, or on icy ground?"
+    answer: "Yes, but take care. Biothane lines stay lighter and are easier to wipe clean than fabric when wet. On ice, walk slowly and do not let your dog run fast enough to pull you over."
+  - question: "Is a long line the same as a retractable leash?"
+    answer: "No. A long line is a plain lead that you control with your hands, so it gives clear, steady feedback. Retractable leashes always put a little tension on the dog and can snap back or cause cuts, so they are not ideal for recall training."
+  - question: "When can my dog go off leash?"
+    answer: "Only when your dog comes back reliably around real distractions on the long line, and only where off-leash dogs are allowed and safe. Many owners keep using the line near roads or wildlife long after recall is good."
 ---
 
 A long line — typically 15 to 50 feet of lightweight leash — bridges the gap between full leash control and off-leash freedom. It's one of the most useful, underused tools for safely building recall and giving dogs more space to explore without full off-leash risk.
@@ -35,3 +46,5 @@ Look for lightweight, flat webbing or biothane material (rounded cord styles can
 ## Building Toward Real Reliability
 
 A long line is a training bridge, not a permanent solution — the goal is a recall solid enough to eventually trust further afield. If you want a full recall curriculum that incorporates long-line work systematically, a structured training program can walk you through the complete progression.
+
+For the recall cue itself, read [how to teach your dog to come when called](../teach-dog-to-come-when-called/). If your dog chases cars, bikes, or wildlife, see [stopping a dog from chasing cars or bikes](../stop-dog-chasing-cars-or-bikes/). A long line also helps with [leash pulling](../leash-pulling-training-techniques/) by giving your dog more freedom on walks.

@@ -5,6 +5,17 @@ publishDate: 2026-08-30
 keywords: ["teach dog place command", "go to your bed training", "dog mat training"]
 offerKey: "primary"
 category: "Obedience & Commands"
+faqs:
+  - question: "How long does it take to teach a dog the place command?"
+    answer: "Many dogs learn to step onto the mat within a few short sessions. Staying there calmly with distractions, like the doorbell or guests, usually takes several weeks of short daily practice."
+  - question: "What should I use as a place mat or bed?"
+    answer: "Anything your dog can clearly stand or lie on and that you can move around the house: a flat mat, a dog bed, or a raised cot. A portable mat is handy because you can take the cue to a friend's house or a hotel."
+  - question: "Can I use place when holiday guests come over?"
+    answer: "Yes, but practice before the big day. Rehearse with a family member ringing the doorbell, and keep a leash or baby gate as backup while guests arrive. Give your dog a chew on the mat so staying there is easy."
+  - question: "My dog keeps getting off the mat. What am I doing wrong?"
+    answer: "Usually the duration or distraction level went up too fast. Go back to shorter stays, reward more often while your dog is on the mat, and always use a clear release word so your dog knows when it is okay to leave."
+  - question: "Is place the same as a stay?"
+    answer: "They are related. Stay means hold this exact position, while place means stay on this spot and you can sit, lie down, or shift around. Many owners find place easier for long periods, like during meals."
 ---
 
 "Place" (or "go to your bed") is one of the highest-value cues you can teach — it gives your dog a clear job during mealtimes, guests arriving, or any moment you need them settled and out from underfoot.
@@ -25,7 +36,7 @@ category: "Obedience & Commands"
 
 ## Why This Cue Is So Useful
 
-"Place" solves a huge range of everyday problems — door greetings, begging at the table, general underfoot chaos — by giving your dog a clear, well-reinforced alternative to whatever they'd otherwise be doing. It pairs especially well with our guide on [stopping jumping on people](../stop-dog-jumping-on-people/), since a solid place cue gives your dog somewhere to be instead of at the door.
+"Place" solves a huge range of everyday problems — door greetings, begging at the table, general underfoot chaos — by giving your dog a clear, well-reinforced alternative to whatever they'd otherwise be doing. It pairs especially well with our guide on [stopping jumping on people](../stop-dog-jumping-on-people/), since a solid place cue gives your dog somewhere to be instead of at the door. It also helps with [begging at the table](../stop-dog-begging-for-food/) and builds on the same duration skills as [teaching a reliable stay](../teach-dog-to-stay/). For dogs who bark or get overexcited when visitors arrive, see [stopping barking at strangers](../stop-dog-barking-at-strangers/) and [calming a hyperactive dog](../calm-a-hyperactive-dog/).
 
 ## Building It Into a Full Routine
 
