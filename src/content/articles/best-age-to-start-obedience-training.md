@@ -5,15 +5,26 @@ publishDate: 2026-07-31
 keywords: ["best age to start obedience training", "when to start training a puppy", "puppy training age"]
 offerKey: "primary"
 category: "Puppy Basics"
+faqs:
+  - question: "Can I start training an 8-week-old puppy?"
+    answer: "Yes. Puppies can learn simple things like their name, sit, and going into a crate from the first days at home. Keep sessions to 2 or 3 minutes and use food rewards, never physical corrections."
+  - question: "When should my puppy start a training class?"
+    answer: "Many puppy classes accept puppies after their first round of vaccines. Ask your vet when your puppy is ready, and look for a class that uses reward-based methods and keeps play supervised."
+  - question: "Is it too late to train an older dog?"
+    answer: "No. Adult and senior dogs learn new cues well. It can take a little longer to change long-standing habits, so keep sessions short and positive. If an older dog seems stiff, sore, or confused, ask your vet first."
+  - question: "What should I teach first?"
+    answer: "Start with the puppy's name, a hand target, sit, and a positive crate or bed routine, plus potty training. Recall and loose-leash walking come next."
+  - question: "Does a holiday puppy need a different plan?"
+    answer: "The plan is the same, but the timing is harder: visitors, noise, and travel can overwhelm a young puppy. Keep a quiet rest area, stick to the potty schedule, and let guests greet the puppy calmly one at a time."
 ---
 
 A common myth is that formal training should wait until 6 months old. In reality, informal training can — and should — start the day you bring your puppy home. The "best age" depends more on what you're teaching than a single magic number.
 
 ## A Practical Age-by-Age Guide
 
-- **8–12 weeks:** Focus on name recognition, hand-target, sit, and building a positive association with a crate. Keep sessions to 2–3 minutes, several times a day.
-- **3–4 months:** Add "come," loose-leash walking basics, and impulse control games. This is also a key window for structured socialization.
-- **4–6 months (teething):** Redirect chewing energy into training games; continue reinforcing earlier cues consistently as distractions increase.
+- **8–12 weeks:** Focus on [name recognition](../teach-puppy-their-name/), hand-target, sit, and building a positive association with a crate (see our [crate training method](../best-crate-training-method/)). Keep sessions to 2–3 minutes, several times a day.
+- **3–4 months:** Add "come," loose-leash walking basics, and impulse control games. This is also a key window for structured socialization. A good [puppy training class](../choose-right-puppy-training-class/) can help.
+- **4–6 months (teething):** Redirect chewing energy into training games (see [stopping puppy biting](../stop-puppy-biting/)); continue reinforcing earlier cues consistently as distractions increase.
 - **6 months+:** Layer in duration and distraction — holding a "stay" longer, practicing recall around other dogs, and generalizing commands to new environments.
 
 ## Step-by-Step Starting Plan
