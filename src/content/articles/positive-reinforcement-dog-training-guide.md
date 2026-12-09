@@ -5,6 +5,17 @@ publishDate: 2026-08-09
 keywords: ["positive reinforcement dog training", "reward based dog training", "how does positive reinforcement work"]
 offerKey: "primary"
 category: "Obedience & Commands"
+faqs:
+  - question: "What do I do when my dog does something wrong?"
+    answer: "Interrupt calmly, show your dog what to do instead, and reward that. Then change the setup so the mistake is harder to repeat, for example by moving food off the counter or using a leash or gate. Our beginner training mistakes guide covers the most common slip-ups."
+  - question: "Won't all those treats make my dog overweight?"
+    answer: "Use tiny pieces, about the size of a pea, and count them as part of the day's food. You can also use part of your dog's regular meal for training. Ask your vet about the right daily amount for your dog."
+  - question: "My dog isn't interested in food. What can I use instead?"
+    answer: "Try higher-value treats, train before meals, or use play, a favorite toy, a chance to sniff, or going through a door as the reward. A sudden loss of appetite is worth a vet check."
+  - question: "Is positive reinforcement enough for aggression or serious fear?"
+    answer: "Reward-based methods are widely recommended for these problems, but they need a plan made for your dog. Talk to your vet first to rule out pain, then work with a qualified behavior professional rather than trying to fix serious aggression on your own."
+  - question: "How do I stop using treats every time?"
+    answer: "Once a cue is reliable, reward most repetitions, then some, then occasionally, mixing in praise and real-life rewards. Keep paying well for hard situations, like recall at the park."
 ---
 
 Positive reinforcement is the foundation of most modern, evidence-based dog training: rewarding behaviors you want more of, rather than punishing behaviors you want less of. It's simple in concept but easy to apply inconsistently — here's how to do it well.
@@ -26,6 +37,8 @@ Behaviors that get rewarded tend to repeat; behaviors that get ignored tend to f
 - **"Positive reinforcement means no rules."** It doesn't — you're still shaping specific, expected behaviors, just through reward rather than punishment.
 - **"My dog will only listen if I have treats forever."** With a proper fade-out plan (moving to intermittent, then life rewards), most dogs generalize well beyond needing a treat in hand.
 - **"It's too slow for real problems."** Reward-based methods are well-supported for both basic obedience and many behavior problems, including reactivity and anxiety-driven issues, precisely because they don't add the fear or stress that can worsen those behaviors.
+
+To see how this compares with correction-based methods, read [positive reinforcement vs balanced training](../positive-reinforcement-vs-balanced-training/). Good first cues to practice with are [come when called](../teach-dog-to-come-when-called/) and [leave it and drop it](../teach-leave-it-and-drop-it/), and our [beginner mistakes guide](../dog-training-mistakes-beginners-make/) helps you avoid common slip-ups.
 
 ## Building a Full Training Plan
 

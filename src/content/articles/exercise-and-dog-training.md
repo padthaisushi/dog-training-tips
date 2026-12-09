@@ -5,6 +5,17 @@ publishDate: 2026-09-03
 keywords: ["how much exercise does my dog need", "exercise and dog training", "dog training and physical activity"]
 offerKey: "primary"
 category: "General Guides"
+faqs:
+  - question: "It's too cold or icy to walk my dog for long. How do I keep training on track?"
+    answer: "Swap some walk time for indoor work: short training sessions, scent games like hiding treats around a room, puzzle feeders, and tug with a \"drop it.\" Ten to fifteen minutes of focused brain work can tire many dogs as much as a longer walk. Protect paws from ice and de-icing salt when you do go out."
+  - question: "Should I exercise my dog before or after a training session?"
+    answer: "For high-energy dogs, a few minutes of play or a sniff walk before training usually helps them focus. Avoid wearing a dog out completely first, since an exhausted dog learns poorly too. Keep sessions short and end while your dog is still keen."
+  - question: "Can too much exercise make behavior worse?"
+    answer: "It can. Lots of high-arousal activity, such as endless ball throwing, can build stamina and excitement without teaching calm. Mix in calm activities like sniffing, chewing, and settle practice so your dog learns to switch off as well."
+  - question: "How much exercise does a puppy need?"
+    answer: "Puppies need several short play and sniff sessions a day rather than long, repetitive runs. Ask your vet what is right for your puppy's breed and growth, especially before jogging or lots of jumping."
+  - question: "My dog suddenly doesn't want to walk or play. Is that a training problem?"
+    answer: "Not necessarily. A sudden drop in energy, limping, stiffness, or reluctance to move can be a sign of pain or illness. Check with your vet before treating it as a motivation problem."
 ---
 
 Training struggles are sometimes actually exercise problems in disguise — an under-exercised dog has a much harder time focusing, settling, and responding consistently, no matter how good your training technique is.
@@ -31,6 +42,8 @@ Excess, unspent energy shows up as difficulty focusing, impulsivity, and a lower
 - Assuming one daily walk covers a high-energy breed's actual needs.
 - Only providing physical exercise while neglecting mental stimulation, which many dogs need just as much.
 - Expecting training to "fix" a behavior that's really rooted in chronic under-exercise.
+
+If your dog still can't settle after enough activity, see our guides to [calming a hyperactive dog](../calm-a-hyperactive-dog/) and [stopping furniture chewing](../stop-dog-chewing-furniture/). A [place command](../teach-place-command/) is a good way to practice calm indoors.
 
 ## Putting It All Together
 
