@@ -32,6 +32,8 @@ Set up a camera for a short absence. If howling starts within minutes of you lea
 4. **Avoid punishing the howling itself.** Since you're not present when it happens, delayed punishment doesn't connect to the behavior and can add general anxiety instead of reducing it.
 5. **Build a consistent pre-departure routine** that doesn't telegraph "big deal, I'm leaving" — practice picking up keys and putting on shoes without leaving, so those cues stop predicting distress.
 
+If loud bangs are the trigger, our [New Year's Eve fireworks prep plan](../prepare-dog-for-new-years-eve-fireworks/) walks through a safe room and gentle sound practice step by step.
+
 If your dog also chews doors or furniture while you are out, see our guide to [separation anxiety training](../separation-anxiety-training-tips/) — the same gradual-departure plan covers both.
 
 ## Common Mistakes
