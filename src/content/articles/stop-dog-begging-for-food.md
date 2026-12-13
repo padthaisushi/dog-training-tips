@@ -42,4 +42,4 @@ Behaviors reinforced on an unpredictable schedule (a dropped piece of food here,
 
 Because begging is often maintained by occasional "wins," expect a few weeks of full consistency before you see a real drop-off. If your household struggles with consistency, a structured training program with clear household rules can make the plan easier to stick to.
 
-If your dog grabs food that falls on the floor, a solid [leave it and drop it](../teach-leave-it-and-drop-it/) is the best safety backup for busy holiday kitchens.
+If your dog grabs food that falls on the floor, a solid [leave it and drop it](../teach-leave-it-and-drop-it/) is the best safety backup for busy holiday kitchens. If your dog helps themselves to food on the counter while you cook, see our guide to [stopping counter surfing](../stop-dog-counter-surfing/).
