@@ -71,6 +71,11 @@ SITES = {
                 "Why it happens, how it differs from separation anxiety, and what helps",
                 "Step-by-step plan",
             ),
+            "brain-training-for-dogs-alternatives": (
+                "Alternatives to Brain Training for Dogs",
+                "Free videos, books, classes, and private trainers compared",
+                "Comparison table inside",
+            ),
         },
     },
     "woodworking-projects-guide": {

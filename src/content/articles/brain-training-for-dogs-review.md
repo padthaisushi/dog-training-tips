@@ -105,7 +105,7 @@ Prices and offers on sales pages change, so confirm the details at checkout. If 
 | Group class | Usually a multi-week fee | Some, in a group | Puppies and social skills; practice around distractions |
 | Private trainer or behavior consultant | Highest | Full, tailored | Aggression, severe reactivity or anxiety, or when you're stuck |
 
-These options aren't either-or. Many owners get the most out of a course by using it at home and adding a class or a private session for the parts that are hard to get right alone.
+These options aren't either-or. Many owners get the most out of a course by using it at home and adding a class or a private session for the parts that are hard to get right alone. Our [Brain Training for Dogs alternatives](../brain-training-for-dogs-alternatives/) guide compares each option in more detail.
 
 ## If You Buy It: How to Get the Most From It
 

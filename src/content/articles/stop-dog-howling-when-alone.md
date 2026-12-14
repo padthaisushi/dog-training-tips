@@ -37,6 +37,46 @@ If loud bangs are the trigger, our [New Year's Eve fireworks prep plan](../prepa
 
 If your dog also chews doors or furniture while you are out, see our guide to [separation anxiety training](../separation-anxiety-training-tips/) — the same gradual-departure plan covers both.
 
+## Keep a Simple Howling Log
+
+A camera tells you more when you write down what you see. For each absence, note:
+
+| What to record | Example |
+|---|---|
+| Time you left and how long you were gone | 9:00, 20 minutes |
+| When howling started | About 2 minutes after the door closed |
+| How long it lasted | On and off for 10 minutes |
+| Anything happening outside | A siren at 9:12 |
+| What your dog had | Food puzzle, finished in 5 minutes |
+
+After a week or two of entries, patterns often show up. Howling that always starts soon after you leave points toward separation-related distress. Howling that lines up with sirens or a neighbor's dog points to sound triggers. Howling that only starts after a long, quiet stretch suggests boredom.
+
+## A Sample Practice-Departure Session
+
+For dogs whose howling is linked to you leaving, practice departures turn leaving into something boring. Keep each one shorter than the time it takes your dog to start howling.
+
+1. **Do your normal leaving routine:** shoes, keys, coat.
+2. **Step out and close the door** for just a few seconds.
+3. **Come back in calmly**, without a big greeting, before your dog starts to howl.
+4. **Wait a minute or two, then repeat.** Mix up the length so it isn't always getting longer.
+5. **Stretch the time out slowly** over days, only when your dog stays relaxed at the current length.
+
+If your dog howls during a practice, the step was too big. Make the next few much shorter. While you're working on this, try to limit real absences that are longer than your dog can handle. A friend, a dog sitter, or daycare can help, as the FAQ mentions.
+
+## Set Up a Calmer Space
+
+A few changes to the room your dog stays in can help, whatever the cause:
+
+- **Muffle outside sound** with white noise, a fan, or quiet music, and close windows if sirens or other dogs are a trigger.
+- **Block the view** of the street if passing dogs set off howling. Our guide to [barking at the window](../stop-nuisance-barking-at-window/) covers easy ways to do this.
+- **Give a long-lasting food puzzle or lick mat** as you leave, to cover the early minutes.
+- **Pick a spot where your dog already rests well**, with a comfortable bed and water.
+- **Exercise before you go.** A walk and a sniffing game before you leave can help a dog rest afterwards. See [exercise and dog training](../exercise-and-dog-training/) for ideas.
+
+## Talking to Your Neighbors
+
+If neighbors have heard the howling, a short, friendly conversation helps. Let them know you're aware of it and working on it, and ask them to tell you if they notice it at particular times. Their notes can fill gaps in your own log. For senior dogs, or if the howling started suddenly, see your vet first, as covered in the FAQ.
+
 ## Common Mistakes
 
 - Assuming all howling is separation anxiety without checking for other triggers first.

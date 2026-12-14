@@ -45,6 +45,49 @@ A **clicker** produces a single, distinct sound that's always identical — no t
 
 If you choose the clicker, our [clicker training for beginners guide](../clicker-training-101-for-beginners/) shows how to start. Both are tools for [positive reinforcement training](../positive-reinforcement-dog-training-guide/).
 
+## Side-by-Side Comparison
+
+| | Clicker | Marker word |
+|---|---|---|
+| Equipment | Needs a clicker in your hand | Nothing to carry |
+| Sound | Identical every time | Varies a little with your tone and mood |
+| Hands | Uses one hand | Hands-free |
+| Timing | Many people find it easier to be precise | Easy once you've practiced saying it the same way |
+| Family use | Everyone needs a clicker and the same habits | Everyone agrees on one word |
+| Noise-sensitive dogs | The click can startle some dogs | A soft word is usually easier |
+| Best for | Dedicated sessions, tricks, shaping new behaviors | Walks, doorways, everyday manners |
+
+## How to "Charge" Your Marker
+
+A click or a word means nothing to your dog at first. You give it meaning by pairing it with food. The process is the same for both:
+
+1. **Sit somewhere quiet with a handful of small, soft treats.**
+2. **Click or say your word, then hand over a treat right away.** Your dog doesn't need to do anything yet.
+3. **Repeat about ten times, then take a break.** Do a few of these short sessions over a day or two.
+4. **Test it.** Wait until your dog is looking away, then mark. If they turn toward you expecting a treat, the marker has meaning. Give the treat.
+
+Keep your treat hand still until after the marker. If you reach for food first, your dog will learn to watch your hand instead of listening for the signal.
+
+## Common Timing Problems
+
+Whichever marker you choose, these habits weaken it:
+
+- **Marking late.** If you mark after your dog has already stood up from a sit, you've rewarded standing up. Mark the instant the behavior happens, even if the treat takes a second longer.
+- **Using the marker to get attention.** Saying "yes, yes, yes" to call your dog over turns it into background noise. Use their name or a recall cue for that.
+- **Marking without a reward.** A marker that sometimes means nothing loses its value. If you mark by accident, give a treat anyway.
+- **Moving while you mark.** Leaning, pointing, or reaching as you mark can become part of the signal. Try to stay still, mark, then deliver the reward.
+- **Mixing up words.** If "yes," "good," and "nice" all sometimes mean "treat coming," your dog has to guess. Keep praise words separate from your marker, as the FAQ explains.
+
+## Using a Marker in Real Life
+
+Once your marker is charged, use it wherever good choices happen:
+
+- **On walks**, mark the moment the leash goes slack or your dog checks in with you. A marker word is handy here because your hands are busy. Our [leash pulling guide](../leash-pulling-training-techniques/) shows how to build on this.
+- **At the door**, mark sitting calmly while the door opens.
+- **Around the house**, mark calm behavior you'd like to see more of, such as lying down quietly while you eat.
+
+If you started with a clicker, it's fine to keep it for training sessions and use your word out in the world. Just pair the two first, as described in the FAQ, so your dog knows they mean the same thing.
+
 ## What Actually Matters Most
 
 Regardless of which you choose, the principle that makes either one work is consistency: always follow the marker with a reward, and keep the timing tight. If you want a structured curriculum that builds precise marker-based training from the ground up, a dedicated training program can walk you through it either way. See our [Brain Training for Dogs review](../brain-training-for-dogs-review/) for an honest look at one option.
