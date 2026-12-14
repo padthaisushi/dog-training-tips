@@ -30,7 +30,7 @@ Most weak recalls come from one root cause: the cue got used mostly in situation
 2. **Build value in low-distraction settings first.** Call your dog from a few feet away at home, and reward generously — high-value treats, not just kibble.
 3. **Make coming back always pay off.** Even if you're calling your dog in from play, reward and then release them to keep playing sometimes, so recall doesn't always mean "fun is over."
 4. **Add distance and distractions gradually.** Practice in the yard, then a quiet park, then busier areas — always on a [long line](../long-line-training-guide/) until reliability is proven.
-5. **Use a long line, not off-leash, during training.** A 15–30 foot training lead lets you enforce the cue without chasing your dog if they ignore it.
+5. **Use a long line, not off-leash, during training.** A 15–30 foot training lead lets you enforce the cue without chasing your dog if they ignore it. If your dog bolts after moving things, pair recall work with our guide on [how to stop a dog from chasing cars or bikes](../stop-dog-chasing-cars-or-bikes/).
 
 ## Common Mistakes
 

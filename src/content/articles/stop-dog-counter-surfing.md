@@ -1,6 +1,6 @@
 ---
 title: "How to Stop a Dog From Counter Surfing (Before the Holiday Roast Goes Missing)"
-description: "Why dogs steal food from counters, how to make the kitchen boring, and a step-by-step plan using a mat, leave it, and kitchen gates, plus a holiday cooking checklist and when to call the vet."
+description: "Why dogs steal food from counters and a step-by-step plan to stop it with a mat, leave it, and kitchen gates, plus a holiday cooking checklist."
 publishDate: 2026-12-14
 keywords: ["how to stop dog counter surfing", "dog counter surfing", "dog stealing food from counter", "stop dog jumping on kitchen counter", "dog counter surfing holidays"]
 offerKey: "primary"

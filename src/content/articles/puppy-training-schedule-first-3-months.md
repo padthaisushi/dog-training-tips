@@ -18,7 +18,7 @@ faqs:
     answer: "Ask your vet. Many vets support careful early socialization, such as carrying your puppy, meeting healthy vaccinated adult dogs, or joining a puppy class that checks vaccines, while avoiding places with unknown dogs like dog parks. Our guide to choosing a puppy training class covers what to check."
 ---
 
-The first three months at home set the foundation for everything that follows. You don't need a rigid curriculum — but having a rough week-by-week structure prevents the common trap of training nothing consistently.
+The first three months at home set the foundation for everything that follows. You don't need a rigid curriculum — but having a rough week-by-week structure prevents the common trap of training nothing consistently. (Wondering whether your puppy is old enough to start? See [the best age to start obedience training](../best-age-to-start-obedience-training/).)
 
 ## Weeks 1–2: Settling In
 

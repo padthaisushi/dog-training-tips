@@ -1,6 +1,6 @@
 ---
 title: "Dog Scared of Fireworks? A 3-Week New Year's Eve Prep Plan"
-description: "A week-by-week plan to prepare a noise-sensitive dog for New Year's Eve fireworks: a safe room, gentle sound practice, a vet check for severe fear, and a night-of checklist to prevent escapes."
+description: "A 3-week plan to prepare a noise-sensitive dog for New Year's Eve fireworks: a safe room, gentle sound practice, a vet check, and a night-of checklist."
 publishDate: 2026-12-12
 keywords: ["prepare dog for new years eve fireworks", "dog scared of fireworks new years eve", "fireworks desensitization for dogs", "how to calm dog during fireworks"]
 offerKey: "primary"
