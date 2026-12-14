@@ -2,6 +2,7 @@
 title: "How to Choose the Right Puppy Training Class"
 description: "What to look for in a puppy training class — and the red flags that mean you should look elsewhere."
 publishDate: 2026-08-15
+updatedDate: 2026-12-15
 keywords: ["how to choose a puppy training class", "best puppy training class", "puppy obedience class"]
 offerKey: "primary"
 category: "Puppy Basics"
@@ -38,6 +39,40 @@ A good puppy class can jumpstart socialization and manners; a bad one can set yo
 ## In-Person vs. Online Options
 
 In-person classes offer real-time feedback and structured socialization opportunities that are hard to replicate remotely. Online, self-paced training programs can be a strong complement (or alternative if local classes aren't available or affordable) — especially for building consistency between sessions or when you want a structured curriculum you can revisit anytime. Our [Brain Training for Dogs review](../brain-training-for-dogs-review/) looks at one online course and when a live class is the better choice.
+
+## Questions to Ask Before You Enroll
+
+A short phone call or email can tell you a lot. Useful questions include:
+
+- **What happens when a puppy gets it wrong?** You want to hear about redirecting, making the step easier, or rewarding the right choice, not about corrections.
+- **How many puppies are in each class, and how many instructors?** A second helper makes a big difference in a busy room.
+- **What age and vaccine rules do you have?** Clear answers are a good sign the facility takes health seriously.
+- **What will we work on each week?** A simple outline (name response, handling, sit, loose-leash basics, settling on a mat) shows the course has a plan.
+- **Can I watch a session first?** Good trainers are usually happy to let you observe.
+
+## What a Good First Class Looks Like
+
+The first session is often run without puppies, or with puppies but very little demanded of them. That's normal. A good instructor will spend time on how puppies learn, how to use treats well, and how to set up your home so the puppy can succeed.
+
+When puppies are present, watch the room. The puppies should mostly look curious and engaged, with breaks to rest. Play should be supervised and short, with shy puppies given a quieter space rather than being pushed into the group. Owners should be getting individual tips, not just following along. If your puppy spends the whole hour hiding or barking, mention it to the instructor; a good one will adjust the setup for you.
+
+## Matching the Class to Your Puppy
+
+Not every puppy fits every class. Think about your own puppy before you choose:
+
+- **Shy or easily overwhelmed puppies** often do better in a small class, or with one or two private lessons first.
+- **Very confident, boisterous puppies** need a class where play is well managed so they don't learn to bully.
+- **Small breeds** benefit from play groups matched by size.
+- **Puppies with a specific problem,** such as intense biting or guarding food, may need a private session alongside a group class.
+- **Older puppies,** from around five or six months, often fit better in an adolescent or basic manners class than in a class for very young puppies.
+
+If you're unsure, describe your puppy to the instructor and ask which class they'd suggest. A good school will tell you honestly if another class, or another school, would suit your puppy better.
+
+## Cost and What You Should Get for It
+
+Class prices vary widely by area and format, so compare what's included rather than the price alone. Look at the number of weeks, how long each session runs, the class size, and whether you can get help between sessions by email or a quick call. Some schools offer a make-up session if you miss a week.
+
+A cheaper class with a crowded room and no feedback is rarely a bargain. If cost or schedules make a class hard to manage, our [Brain Training for Dogs alternatives](../brain-training-for-dogs-alternatives/) guide compares classes with free guides, books, online courses and private trainers, including what each type usually costs.
 
 ## Making the Most of Any Class
 

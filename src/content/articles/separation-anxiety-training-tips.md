@@ -2,6 +2,7 @@
 title: "Separation Anxiety in Dogs: Training Tips"
 description: "How to recognize true separation anxiety in dogs and a gradual desensitization plan to help your dog feel calmer when left alone."
 publishDate: 2026-07-25
+updatedDate: 2026-12-15
 keywords: ["separation anxiety in dogs", "dog anxious when left alone", "separation anxiety training"]
 offerKey: "primary"
 category: "Behavior Problems"
@@ -33,6 +34,41 @@ Set up a camera and leave for a short trip. True separation anxiety usually star
 5. **Avoid punishment entirely.** Anxiety-driven behavior isn't defiance. Punishment adds stress and typically makes separation anxiety worse.
 
 If alone-time chewing is the main problem rather than panic, see [how to stop a dog from chewing furniture](../stop-dog-chewing-furniture/). For dogs that are uneasy in a crate, [crate training an adult dog](../crate-train-adult-dog/) covers a slower introduction.
+
+## Keep Track of Progress
+
+Separation anxiety training moves in small steps, and it's easy to lose sight of progress. A simple log helps. After each practice absence, note how long you were gone and how your dog responded: relaxed, a little unsettled, or anxious. A camera or a video call on an old phone lets you watch without returning early.
+
+Aim to keep most sessions in the "relaxed" range. If your dog shows stress at a duration they handled yesterday, go back to a shorter time for a few days. Bad days are normal. What matters is the trend over several weeks, not any single session.
+
+## Managing Absences While You Train
+
+One of the hardest parts of this work is that every real absence longer than your dog can cope with can undo progress. While you're training, try to avoid leaving your dog alone beyond their current comfort level. Options include:
+
+- A friend, family member or neighbor who can stay with your dog
+- A dog sitter or a trusted daycare, if your dog enjoys it
+- Taking your dog with you on errands where that's safe and allowed
+- Working from home on some days, if that's possible
+
+It isn't always practical to cover every absence, but the fewer overwhelming absences your dog has, the faster training tends to go.
+
+## Exercise and Enrichment Before You Leave
+
+A dog who has had a walk, a sniff around new places and a short training session is often calmer when alone. Before practice absences, give your dog a chance to use their energy, then let them settle for a while before you go. Sniffing games, food puzzles and lick mats can help a dog wind down.
+
+Enrichment supports training, but it doesn't replace it. A food puzzle can help a mildly anxious dog, but a dog in real panic often won't touch food at all. If your dog ignores a favorite treat when you leave, that's a useful sign they are over their threshold.
+
+## Building Independence at Home
+
+Many dogs with separation anxiety follow their owner from room to room. You can help them feel more relaxed apart while you're still at home. Teach a calm "place" behavior on a mat (see [how to teach the place command](../teach-place-command/)), and reward your dog for resting there while you move around the room, then step out briefly.
+
+Baby gates are useful here. Your dog can see you while learning that being on the other side of a barrier is safe. Keep this practice low-key and short, and pair it with things your dog enjoys.
+
+## Choosing the Right Kind of Help
+
+Separation anxiety varies a lot from dog to dog, and so does the right kind of help. Your vet is the first stop for any dog who panics, injures themselves or can't be left even briefly; they can rule out medical problems and discuss whether medication might help alongside training. Some trainers specialize in separation anxiety and work remotely, watching your dog on video during practice absences. A veterinary behaviorist can help with severe cases.
+
+Online courses and free guides can help with general calm and confidence, but they aren't a tailored plan for true panic. Our [Brain Training for Dogs alternatives](../brain-training-for-dogs-alternatives/) guide compares courses, classes and private trainers so you can choose what fits your dog.
 
 ## Common Mistakes
 
