@@ -5,6 +5,7 @@ publishDate: 2026-08-22
 keywords: ["how to calm a hyperactive dog", "hyper dog training", "calm down overexcited dog"]
 offerKey: "primary"
 category: "Behavior Problems"
+image: "images/og/calm-a-hyperactive-dog.png"
 faqs:
   - question: "How do I keep a hyper dog busy on cold or rainy days?"
     answer: "Use indoor games that work the brain: find-the-treat games, snuffle mats, puzzle feeders, short training sessions, and a few rounds of tug with clear start and stop cues. Ten minutes of sniffing and thinking can tire many dogs more than a quick walk."

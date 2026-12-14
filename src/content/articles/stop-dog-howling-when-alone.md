@@ -5,6 +5,7 @@ publishDate: 2026-08-19
 keywords: ["stop dog howling when left alone", "dog howls when alone", "dog howling separation"]
 offerKey: "primary"
 category: "Behavior Problems"
+image: "images/og/stop-dog-howling-when-alone.png"
 faqs:
   - question: "My neighbors complained about my dog howling. What should I do first?"
     answer: "Find out when it happens with a camera or audio recording, tell your neighbors you are working on it, and reduce absences while you train. Short practice departures, a food puzzle at leaving time, and white noise usually help faster than any device."

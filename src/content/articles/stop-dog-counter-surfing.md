@@ -5,6 +5,7 @@ publishDate: 2026-12-14
 keywords: ["how to stop dog counter surfing", "dog counter surfing", "dog stealing food from counter", "stop dog jumping on kitchen counter", "dog counter surfing holidays"]
 offerKey: "primary"
 category: "Behavior Problems"
+image: "images/pin_dog_counter_surfing.png"
 faqs:
   - question: "Why does my dog counter surf even when I'm watching?"
     answer: "Usually because it has paid off before. Each time a dog finds food on a counter, the behavior is rewarded right away, and a reward that comes only now and then keeps the habit strong. Some dogs also learn to wait until you look away. The fix is to make sure the counter never pays off again and to reward a different behavior, like lying on a mat."

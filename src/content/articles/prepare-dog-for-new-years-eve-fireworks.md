@@ -5,6 +5,7 @@ publishDate: 2026-12-12
 keywords: ["prepare dog for new years eve fireworks", "dog scared of fireworks new years eve", "fireworks desensitization for dogs", "how to calm dog during fireworks"]
 offerKey: "primary"
 category: "Behavior Problems"
+image: "images/pin_dog_fireworks.png"
 faqs:
   - question: "Is three weeks enough to fix my dog's fear of fireworks?"
     answer: "Usually not completely. Sound desensitization often takes months, so the realistic goal for a few weeks is a calmer night: a safe room your dog already likes, a routine that avoids the loudest hours, and a vet plan for dogs with severe fear. Keep the gentle sound practice going after New Year's so next year is easier."

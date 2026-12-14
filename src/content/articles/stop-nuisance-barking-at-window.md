@@ -5,6 +5,7 @@ publishDate: 2026-08-25
 keywords: ["stop dog barking at window", "dog barks at everything outside window", "window barking training"]
 offerKey: "primary"
 category: "Behavior Problems"
+image: "images/og/stop-nuisance-barking-at-window.png"
 faqs:
   - question: "Why does my dog bark at the window only when I'm not home?"
     answer: "With no one to interrupt, every passerby becomes a chance to bark, and the passerby always leaves. Block the view of the street while you are out (window film or a closed room) so the habit is not rehearsed for hours."

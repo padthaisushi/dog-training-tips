@@ -5,6 +5,7 @@ publishDate: 2026-08-23
 keywords: ["dog guarding couch", "dog guarding bed aggression", "stop dog resource guarding furniture"]
 offerKey: "primary"
 category: "Behavior Problems"
+image: "images/og/stop-dog-guarding-couch-or-bed.png"
 faqs:
   - question: "Why does my dog growl when I try to move them off the couch?"
     answer: "Most dogs growl because they are worried about losing a comfortable spot or being handled, not because they are trying to be dominant. The growl is a warning, so do not punish it; punishing a growl can teach a dog to bite without warning."

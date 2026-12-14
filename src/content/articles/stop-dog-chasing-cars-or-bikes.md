@@ -5,6 +5,7 @@ publishDate: 2026-08-24
 keywords: ["stop dog chasing cars", "dog chasing bikes training", "prey drive chasing moving objects"]
 offerKey: "primary"
 category: "Behavior Problems"
+image: "images/og/stop-dog-chasing-cars-or-bikes.png"
 faqs:
   - question: "Can a long line help with chasing?"
     answer: "Yes. A long line lets your dog explore more freely while you keep control, which is useful for practicing recall around distractions. Attach it to a harness, not a collar, and use it in open areas away from roads."

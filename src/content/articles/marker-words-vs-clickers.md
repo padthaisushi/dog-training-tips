@@ -5,6 +5,7 @@ publishDate: 2026-08-29
 keywords: ["marker word vs clicker training", "should I use a clicker or marker word", "dog training marker signal"]
 offerKey: "primary"
 category: "Obedience & Commands"
+image: "images/og/marker-words-vs-clickers.png"
 faqs:
   - question: "What is a good marker word?"
     answer: "Pick a short, clear word you don't use much in everyday talk, such as \"yes\" or \"yip.\" Say it the same way every time, and follow it with a reward every time."

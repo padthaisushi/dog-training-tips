@@ -5,6 +5,7 @@ publishDate: 2026-08-08
 keywords: ["crate train an adult dog", "crate training rescue dog", "adult dog crate training"]
 offerKey: "primary"
 category: "Rescue & Multi-Dog Homes"
+image: "images/og/crate-train-adult-dog.png"
 faqs:
   - question: "Is it too late to crate train an older dog?"
     answer: "No. Adult and senior dogs can learn to be comfortable in a crate. It usually takes longer than with a puppy because older dogs already have habits and associations, so plan on a slower pace and let the dog set it."

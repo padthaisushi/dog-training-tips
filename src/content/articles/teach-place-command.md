@@ -5,6 +5,7 @@ publishDate: 2026-08-30
 keywords: ["teach dog place command", "go to your bed training", "dog mat training"]
 offerKey: "primary"
 category: "Obedience & Commands"
+image: "images/og/teach-place-command.png"
 faqs:
   - question: "How long does it take to teach a dog the place command?"
     answer: "Many dogs learn to step onto the mat within a few short sessions. Staying there calmly with distractions, like the doorbell or guests, usually takes several weeks of short daily practice."
