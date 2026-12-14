@@ -29,6 +29,38 @@ faqs:
 4. **Reward duration on the mat.** Gradually increase how long your dog stays there before releasing, rewarding intermittently for calm behavior while in position.
 5. **Build real-world use gradually.** Practice "place" during low-key moments first (you're just sitting nearby), then build up to higher-distraction situations like meals or the doorbell ringing.
 
+## Adding Duration, Distance, and Distractions
+
+These are often called the "three Ds." Work on only one at a time, and make the other two easier when you raise one.
+
+- **Duration.** Start with a few seconds, then 10, 20, 30, and so on. Feed small treats between the paws at a calm, steady rate, then gradually space them out. Ending with your release word ("okay" or "free") matters as much as the stay itself.
+- **Distance.** Send your dog to the mat from one step away, then two, then from across the room. Reward at the mat, not from your hand back at your starting spot, so the mat itself stays valuable.
+- **Distractions.** Add small ones first: you sitting down, picking up a book, walking across the room. Then build toward bigger ones like a knock on the door or the smell of dinner.
+
+If your dog gets up before the release, calmly lead them back without a treat, then make the next repetition a bit easier so they can succeed.
+
+## A Sample Practice Week
+
+Keep sessions short — about three to five minutes, once or twice a day.
+
+1. **Days 1–2:** Toss treats onto the mat and reward for stepping on. Introduce the word "place."
+2. **Days 3–4:** Ask for "place," wait for your dog to lie down, and reward for a few seconds of duration. Practice releasing with your release word.
+3. **Days 5–6:** Add distance (send from across the room) and small distractions (you walking around, opening a cupboard).
+4. **Day 7:** Practice a "pretend" real-life moment: sit down to eat a snack, or have a family member knock softly on the door, with plenty of treats on the mat.
+
+Many dogs need more time than this, especially young or high-energy dogs. Treat the schedule as a guide, not a deadline.
+
+## Using Place for the Doorbell
+
+Door greetings are one of the hardest situations, so build them in layers:
+
+1. Practice "place" with a family member knocking quietly while you stand next to the mat and reward heavily.
+2. Move to the doorbell sound, still with no real visitor.
+3. Add a helper who comes in, says hello calmly, and leaves.
+4. Only then use it with real guests — and keep a leash on your dog or a gate in place for the first few times.
+
+Giving your dog a long-lasting chew on the mat once guests are seated makes staying there much easier.
+
 ## Common Mistakes
 
 - Only practicing in calm, empty rooms and expecting instant reliability with guests at the door.

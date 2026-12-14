@@ -33,6 +33,45 @@ Space guarding usually reflects anxiety about being displaced from a comfortable
 4. **Build a positive association with people approaching the furniture.** While your dog is calmly resting there, toss a treat toward them from a distance without reaching in — repeat over many sessions to build trust.
 5. **Set clear furniture rules consistently.** If the goal is no furniture access at all, apply that consistently from the start using management (baby gates, an appealing dog bed) rather than repeated confrontation over an allowed-then-revoked privilege.
 
+## Learn the Early Warning Signs
+
+A growl is rarely the first signal. Most dogs show quieter signs before that, and spotting them lets you back off and change the plan before anyone gets snapped at. Watch for:
+
+- **Stiffening or freezing** when someone walks toward the couch or bed.
+- **A hard stare** at the approaching person, or the dog turning its head away while keeping its eyes on them (you may see the whites of the eyes).
+- **Lowering the head over the spot** or pressing the body down into the cushion.
+- **Lip licking, a closed mouth, or a lifted lip** when someone sits down nearby.
+
+If you see any of these, stop moving toward the dog, breathe, and use one of the calm options below instead of reaching in. Each time a dog's quiet signals are respected, there is less reason to escalate to a growl or snap.
+
+## How to Teach "Off" Away From the Problem Spot
+
+Start somewhere your dog doesn't care about — a low step, a cushion on the floor, or a piece of furniture they don't guard.
+
+1. **Lure off.** Toss a treat on the floor a few feet away. As your dog hops down to get it, say "yes" and give a second treat on the floor.
+2. **Add the word.** After several repetitions, say "off" once, then toss the treat. Your dog learns that the word predicts the treat landing on the floor.
+3. **Fade the visible lure.** Say "off," wait a second, and reward from your pocket only after all four paws are on the floor.
+4. **Raise the value of leaving.** On the guarded couch, use your best treats at first. Leaving the spot should always pay well, especially early on.
+5. **Invite back on sometimes (if your household allows it).** If your dog is allowed on furniture, occasionally say "off," reward, and then invite them back up. That way "off" doesn't always mean losing the spot for good.
+
+## What to Do in the Moment
+
+Sometimes you need the dog off the couch right now — a guest is coming, or you need to sit down. Instead of reaching for the collar:
+
+- Walk to the kitchen and rattle the treat jar or open the fridge, then reward your dog for following you.
+- Toss a treat on the floor well away from the couch, and step between your dog and the couch once they get down.
+- Leave the room and call your dog cheerfully. Many dogs choose company over the spot.
+
+Afterward, block access (close the door, put a box or baby gate on the couch) so the same situation doesn't repeat today.
+
+## A Sample First Two Weeks
+
+- **Days 1–3:** Management only. Block the couch or bed when you can't supervise, and give your dog an appealing bed of their own in the same room. No testing, no pushing.
+- **Days 4–7:** Practice "off" on low-value surfaces, two or three sessions of a few minutes each per day. Start tossing treats toward your dog from a distance when they rest calmly on their own bed or the couch.
+- **Week 2:** Begin short "off" sessions on the guarded spot with high-value treats, only when your dog is relaxed. Keep a written note of any warning signs, and which situations trigger them — for example, evening, being woken up, or children nearby.
+
+Progress varies a lot between dogs. If warning signs are increasing rather than fading, pause and get professional help rather than pushing on.
+
 ## Common Mistakes
 
 - Physically forcing a dog off furniture, which risks a bite and reinforces the guarding association.

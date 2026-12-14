@@ -29,6 +29,35 @@ Window barking is one of the most self-reinforcing behaviors a dog can develop: 
 4. **Interrupt early, before full escalation.** Catching the behavior at the first look or low growl and redirecting is far easier than interrupting once your dog is in a full barking frenzy.
 5. **Increase overall exercise and enrichment.** A dog with unmet activity needs is often more reactive to every passing trigger — addressing the baseline energy level can reduce the intensity of the response.
 
+## Practical Ways to Block the View
+
+Management is what makes the training work, so it's worth setting up properly:
+
+- **Frosted or privacy window film** on the lower part of the window. It lets in light, and is usually easy to remove later. Measure the height of your dog's eye line when standing on the couch, not just on the floor.
+- **Move the couch or chair** that your dog uses as a lookout. Many dogs only bark at windows they can reach comfortably.
+- **Close blinds or curtains** at known trigger times, such as school pickup or the usual delivery window.
+- **Close the door** to the front room when you go out, and leave your dog in a quieter part of the home with a chew.
+- **Add background sound,** like a fan or quiet music, if your dog reacts to outdoor noises as well as sights.
+
+## Teaching the "Check In" Response
+
+The goal is for your dog to see something outside and then look at you or come to you, instead of barking.
+
+1. **Start with a calm trigger at a distance.** When your dog notices something outside but hasn't started barking, say a cheerful word like "thank you" and toss a treat behind them, away from the window.
+2. **Repeat each time they notice a trigger.** Your dog learns that seeing something outside predicts a treat from you.
+3. **Wait for the head turn.** After many repetitions, pause briefly after they notice. Many dogs will start turning toward you on their own. Mark that moment and reward generously.
+4. **Send them to the mat.** Once they reliably turn to you, ask for "place" and reward there, so the full sequence becomes notice → check in → go to mat.
+
+If your dog is already barking hard, they are probably too worked up to learn. Calmly move them away or block the window, and practice again with easier triggers.
+
+## Keeping a Simple Log
+
+For one or two weeks, note the time and trigger each time your dog barks at the window — for example, mail carrier, dog walker, or squirrel. Patterns usually appear quickly, and you can then plan management for the busiest times and practice during the quieter ones. A log also makes progress easier to see: fewer episodes, or shorter ones, mean the plan is working even if barking hasn't stopped completely.
+
+## If You Have More Than One Dog
+
+Window barking often spreads: one dog starts, and the others run over to join in. Work with each dog separately at first, with the other dogs in a different room, so each one can learn the check-in response without the group excitement. Once each dog does well alone, practice with two dogs together, with a second person handing out treats if possible. Management matters even more in a multi-dog home, because the dogs keep each other going when no one is around.
+
 ## Common Mistakes
 
 - Yelling "quiet," which can sound like joining in and may increase arousal rather than reduce it.

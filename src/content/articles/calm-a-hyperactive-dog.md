@@ -31,6 +31,40 @@ faqs:
 
 For step 3, our guide to the [place command](../teach-place-command/) walks through teaching a dog to settle on a mat. For balancing activity with training, see [exercise and dog training](../exercise-and-dog-training/). If restlessness shows up mainly when you leave, read our [separation anxiety](../separation-anxiety-training-tips/) tips.
 
+## Brain Games You Can Do Indoors
+
+These need little space or equipment and suit cold or rainy days. Keep each one short and stop while your dog is still interested.
+
+- **Find it.** Show your dog a treat, say "find it," and toss it a short distance. Once they understand, hide treats around one room while they wait, then release them to search. Sniffing is calming for many dogs.
+- **Cup game.** Put a treat under one of three upturned cups or bowls, shuffle slowly, and let your dog pick. Start with one cup if they're new to it.
+- **Scatter feeding.** Scatter part of a meal across a towel or snuffle mat instead of using the bowl.
+- **Short trick sessions.** Spend two or three minutes on something new — a nose touch to your hand, a spin, or "place." Learning new things is mental work.
+- **Tug with rules.** Tug is fine for many dogs if you start and end it with a cue, ask for a "drop" now and then, and pause the game if teeth touch skin.
+
+## How to Reward Calm (Capturing)
+
+Calm behavior is easy to miss because a quiet dog doesn't ask for attention. To build it:
+
+1. Keep a small pot of low-value treats or part of your dog's kibble somewhere handy.
+2. Whenever your dog lies down or settles on their own, quietly place a treat between their paws. Don't talk much or get them excited.
+3. Over a few days, many dogs start lying down more often because it pays.
+4. Later, add a cue like "settle" just as they lie down, and practice on a mat so the mat itself becomes a signal to relax.
+
+## A Sample Daily Structure
+
+Every household is different, but a day for an energetic dog might look like this:
+
+- **Morning:** A walk with time to sniff, then breakfast from a puzzle feeder.
+- **Midday:** Rest in a quiet room or crate with a chew.
+- **Afternoon:** A short training session and a brain game.
+- **Evening:** A second walk or play session, then dinner and a settle on the mat while the family relaxes.
+
+Having predictable rest times is as important as having activity. Many dogs, especially young ones, get more wound up — not less — when they skip naps.
+
+## Signs the Plan Is Working
+
+Change is usually gradual. Instead of waiting for a "calm dog," look for small improvements over two to four weeks: your dog settles faster after a walk, lies down on their own more often in the evening, recovers sooner after the doorbell, or can do a short training session without getting frantic. If nothing improves after a few weeks of consistent effort, review the exercise and rest balance, and check with your vet.
+
 ## Common Mistakes
 
 - Only addressing physical exercise while ignoring mental enrichment, which leaves a real need unmet.
