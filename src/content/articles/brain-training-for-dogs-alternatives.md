@@ -9,6 +9,14 @@ category: "General Guides"
 reviewKey: "btfd"
 verdictExtra: "Your dog has bitten or panics when alone (see a vet and a qualified professional), you want someone watching you train (a class), or you have one small problem (a free guide)."
 image: "images/og/brain-training-for-dogs-alternatives.png"
+offerBox:
+  title: "The benchmark: Brain Training for Dogs"
+  quickTake:
+    - "**Short answer:** Brain Training for Dogs is a low-cost, step-by-step plan if you like learning through games."
+    - "**Free videos and articles** are enough for one small, specific problem."
+    - "**Group classes** add practice around other dogs; **private trainers** fit serious problems."
+    - "**Good fit for the course:** a friendly dog and an owner who wants a set order to follow."
+    - "**Not for:** biting, serious reactivity or panic when alone. Get in-person help."
 faqs:
   - question: "What is the best free alternative to Brain Training for Dogs?"
     answer: "A mix of free sources can cover a lot. Reward-based YouTube channels such as Kikopup show training step by step on video, and the American Kennel Club's website has many free how-to articles. The catch is that you have to put the pieces in order yourself, which is the main thing a paid course does for you."
@@ -24,7 +32,7 @@ faqs:
 
 Brain Training for Dogs is an online course built around short training games (see our full [Brain Training for Dogs review](../brain-training-for-dogs-review/)). It isn't the only way to train your dog at home, and for some dogs and owners it isn't the best one. This guide compares the main alternatives so you can choose what fits your dog, your budget, and the way you like to learn.
 
-**How we compared them:** We haven't worked through the paid Brain Training for Dogs course or every option below with our own dog. This comparison is research-based: what each option offers, the official Brain Training for Dogs sales page (checked on 2026-12-14), and the reward-based methods we write about across this site. The score above is for Brain Training for Dogs only; see [How We Compared Them](#how-we-compared-them) for why we don't score the alternatives.
+**How we compared them:** We haven't worked through the paid Brain Training for Dogs course or every option below with our own dog. This comparison is research-based: what each option offers, the official Brain Training for Dogs sales page (checked on 2026-12-14), and the reward-based methods we write about across this site. The score further down is for Brain Training for Dogs only; see [How We Compared Them](#how-we-compared-them) for why we don't score the alternatives.
 
 ## Quick Comparison
 
@@ -94,6 +102,8 @@ Every guide on this site uses reward-based methods and explains the reasons behi
 - [Separation anxiety training tips](../separation-anxiety-training-tips/)
 
 The trade-off is structure: these are separate guides for separate problems, not one course that takes you from start to finish. If you want a simple first week to follow, our free, printable [7-Day Brain Games Starter Checklist](../../brain-games-checklist/) puts a few of these games in order.
+
+<!-- scores -->
 
 ## When Brain Training for Dogs Still Makes Sense
 

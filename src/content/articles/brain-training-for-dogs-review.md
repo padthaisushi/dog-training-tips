@@ -8,6 +8,15 @@ offerKey: "primary"
 category: "General Guides"
 reviewKey: "btfd"
 image: "images/og/brain-training-for-dogs-review.png"
+offerBox:
+  title: "What's inside Brain Training for Dogs"
+  hook: "Barking? Jumping? Can't settle?"
+  quickTake:
+    - "**What it is:** a self-paced online course by certified trainer Adrienne Farricelli (CPDT-KA), built on short training games."
+    - "**Best part:** a clear level-by-level order, with a strong focus on calm behavior and impulse control."
+    - "**Good fit:** a healthy, generally friendly dog whose owner wants a plan to follow in short daily sessions."
+    - "**Not for:** biting, serious reactivity or panic when alone. See a vet and a qualified professional first."
+    - "**Low-risk look:** one payment, and 60 days to try the early levels and ask for a refund if they don't suit you."
 faqs:
   - question: "Is Brain Training for Dogs legit?"
     answer: "It's a real online course sold through ClickBank, a long-running digital marketplace, and it's written by Adrienne Farricelli, who lists the CPDT-KA certification from the Certification Council for Professional Dog Trainers. The training methods are reward-based and match mainstream positive reinforcement practice. The sales page is very hyped, though, so judge the course by its lessons, not by its promises."
@@ -68,14 +77,6 @@ The middle levels (High School through University) are the most useful for every
 - **Low cost compared with in-person help.** For the price of a single private session in many areas, you get a full curriculum you can repeat as often as you like.
 - **A refund window.** The 60-day guarantee gives you time to try the early levels and decide.
 
-## Where It Falls Short
-
-- **The sales page overpromises.** It talks about "hidden intelligence" and says almost any behavior problem can be "quickly and easily cured." Real behavior change usually takes weeks of consistent practice, and some problems need professional help. Ignore the hype and the "I don't know how long this offer will be available" urgency.
-- **Nobody watches you train.** Online lessons can't spot that your timing is half a second late or that your dog is stressed. If progress stalls, a session or two with a local trainer can fix things a course can't. Our article on [choosing a training class](../choose-right-puppy-training-class/) covers what to look for.
-- **Not built for serious cases.** Biting, aggression, severe leash reactivity, and true [separation anxiety](../separation-anxiety-training-tips/) need a tailored plan and often a vet check first. The course's behavior library may give useful background, but it shouldn't be your only plan for these.
-- **Some levels are "nice to have."** The later trick levels are fun enrichment, but if you bought the course to stop jumping or pulling, you may not use them much.
-- **We can't judge the video coverage from outside.** The sales page mentions video demonstrations, but it doesn't say how many lessons have video versus text and photos. If you learn best by watching, check this early, within the refund window.
-
 ## Who It's For (and Who Should Skip It)
 
 **A good fit if you:**
@@ -99,6 +100,16 @@ The middle levels (High School through University) are the most useful for every
 When we checked on 2026-12-14, the sales page listed a **one-time price of $67** (shown as reduced from a higher "regular" price) for the course and its bonus material. We didn't see a subscription mentioned. The page offers a **60-day money-back guarantee**, and the purchase is processed by ClickBank.
 
 Prices and offers on sales pages change, so confirm the details at checkout. If you buy, write down the purchase date so you can decide about a refund in good time.
+
+<!-- scores -->
+
+## Where It Falls Short
+
+- **The sales page overpromises.** It talks about "hidden intelligence" and says almost any behavior problem can be "quickly and easily cured." Real behavior change usually takes weeks of consistent practice, and some problems need professional help. Ignore the hype and the "I don't know how long this offer will be available" urgency.
+- **Nobody watches you train.** Online lessons can't spot that your timing is half a second late or that your dog is stressed. If progress stalls, a session or two with a local trainer can fix things a course can't. Our article on [choosing a training class](../choose-right-puppy-training-class/) covers what to look for.
+- **Not built for serious cases.** Biting, aggression, severe leash reactivity, and true [separation anxiety](../separation-anxiety-training-tips/) need a tailored plan and often a vet check first. The course's behavior library may give useful background, but it shouldn't be your only plan for these.
+- **Some levels are "nice to have."** The later trick levels are fun enrichment, but if you bought the course to stop jumping or pulling, you may not use them much.
+- **We can't judge the video coverage from outside.** The sales page mentions video demonstrations, but it doesn't say how many lessons have video versus text and photos. If you learn best by watching, check this early, within the refund window.
 
 ## How It Compares to Other Options
 
