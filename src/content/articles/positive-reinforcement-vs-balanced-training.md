@@ -47,4 +47,4 @@ If you're working on reactivity, our [leash reactivity guide](../stop-leash-reac
 
 ## Making an Informed Choice
 
-Whichever direction you lean, a structured, well-sequenced training program — reward-based or otherwise — will get you further than an unstructured mix of both. Understanding the mechanics behind each approach is the first step to training with intention, not just following whatever's popular.
+Whichever direction you lean, a structured, well-sequenced training program — reward-based or otherwise — will get you further than an unstructured mix of both. Understanding the mechanics behind each approach is the first step to training with intention, not just following whatever's popular. If you're weighing a force-free online course, see our honest [Brain Training for Dogs review](../brain-training-for-dogs-review/).

@@ -38,4 +38,4 @@ For step 3, our guide to the [place command](../teach-place-command/) walks thro
 
 ## When It's More Than Energy
 
-If hyperactivity is paired with an inability to settle even after real exercise, or looks more like anxiety-driven restlessness, it may be worth treating as a distinct issue rather than simple excess energy. A structured training program focused on calm-behavior conditioning can help build the specific skill of settling down, which doesn't always develop on its own.
+If hyperactivity is paired with an inability to settle even after real exercise, or looks more like anxiety-driven restlessness, it may be worth treating as a distinct issue rather than simple excess energy. A structured training program focused on calm-behavior conditioning can help build the specific skill of settling down, which doesn't always develop on its own. Our [Brain Training for Dogs review](../brain-training-for-dogs-review/) looks at one game-based option, including who it suits and who it doesn't.

@@ -40,4 +40,4 @@ faqs:
 
 ## Building It Into a Full Routine
 
-Once trained, "place" becomes a daily-use tool rather than just a trick — many owners use it multiple times a day. If you want it built into a complete household-manners curriculum, a structured training program can help sequence it alongside your other cues.
+Once trained, "place" becomes a daily-use tool rather than just a trick — many owners use it multiple times a day. If you want it built into a complete household-manners curriculum, a structured training program can help sequence it alongside your other cues. Our [Brain Training for Dogs review](../brain-training-for-dogs-review/) covers a course whose impulse-control games pair well with place training.

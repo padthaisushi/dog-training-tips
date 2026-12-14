@@ -42,4 +42,4 @@ If you'd rather keep your hands free, read [marker words vs clickers](../marker-
 
 ## Why It's Worth Learning
 
-Clicker training tends to produce faster, more precise learning than praise alone because of the timing precision. If you want a structured curriculum that builds from basic clicker mechanics into full obedience and behavior work, a step-by-step training program can save a lot of trial and error.
+Clicker training tends to produce faster, more precise learning than praise alone because of the timing precision. If you want a structured curriculum that builds from basic clicker mechanics into full obedience and behavior work, a step-by-step training program can save a lot of trial and error. Our [Brain Training for Dogs review](../brain-training-for-dogs-review/) explains what one popular reward-based course includes.

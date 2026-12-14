@@ -81,4 +81,4 @@ If your dog eats something risky, call your veterinarian or an animal poison con
 
 ## When to Get Help
 
-Talk to your veterinarian if your dog's food stealing suddenly starts or gets much worse, if they seem hungry all the time, or if they're eating non-food items. A certified trainer or behavior consultant can help if your dog guards stolen food or if the habit isn't improving with consistent management. A structured training program can also give your household a clear plan to follow day to day.
+Talk to your veterinarian if your dog's food stealing suddenly starts or gets much worse, if they seem hungry all the time, or if they're eating non-food items. A certified trainer or behavior consultant can help if your dog guards stolen food or if the habit isn't improving with consistent management. A structured training program can also give your household a clear plan to follow day to day; our [Brain Training for Dogs review](../brain-training-for-dogs-review/) looks at one built around impulse-control games.

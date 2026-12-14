@@ -52,4 +52,4 @@ Growling, barking, or avoidance rooted in fear or anxiety tends to get worse wit
 
 Behavior change takes repetition — often weeks, not days — especially for deeply practiced habits like pulling or jumping.
 
-**Fix:** Track small wins over a few weeks instead of judging progress session to session. If you're consistently making these fixes and still stuck, a structured, step-by-step training program can help identify what's actually going wrong.
+**Fix:** Track small wins over a few weeks instead of judging progress session to session. If you're consistently making these fixes and still stuck, a structured, step-by-step training program can help identify what's actually going wrong. Our [Brain Training for Dogs review](../brain-training-for-dogs-review/) explains what one such course does well and where it falls short.

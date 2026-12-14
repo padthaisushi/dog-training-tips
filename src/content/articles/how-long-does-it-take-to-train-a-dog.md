@@ -39,4 +39,4 @@ There's no single answer, but there are realistic ranges — and knowing them he
 
 Instead of asking "is my dog trained yet," track specific, measurable wins: a 30-second stay, a loose leash for one block, a calm greeting at the door. Small, stacked wins are a better progress indicator than an arbitrary finish line.
 
-If you want a clear week-by-week structure instead of guessing at timelines, a structured training program can lay out exactly what to work on at each stage.
+If you want a clear week-by-week structure instead of guessing at timelines, a structured training program can lay out exactly what to work on at each stage. Our [Brain Training for Dogs review](../brain-training-for-dogs-review/) covers one such course, with its strengths and limits.

@@ -46,4 +46,4 @@ If you choose the clicker, our [clicker training for beginners guide](../clicker
 
 ## What Actually Matters Most
 
-Regardless of which you choose, the principle that makes either one work is consistency: always follow the marker with a reward, and keep the timing tight. If you want a structured curriculum that builds precise marker-based training from the ground up, a dedicated training program can walk you through it either way.
+Regardless of which you choose, the principle that makes either one work is consistency: always follow the marker with a reward, and keep the timing tight. If you want a structured curriculum that builds precise marker-based training from the ground up, a dedicated training program can walk you through it either way. See our [Brain Training for Dogs review](../brain-training-for-dogs-review/) for an honest look at one option.

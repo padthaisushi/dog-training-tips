@@ -37,7 +37,7 @@ A good puppy class can jumpstart socialization and manners; a bad one can set yo
 
 ## In-Person vs. Online Options
 
-In-person classes offer real-time feedback and structured socialization opportunities that are hard to replicate remotely. Online, self-paced training programs can be a strong complement (or alternative if local classes aren't available or affordable) — especially for building consistency between sessions or when you want a structured curriculum you can revisit anytime.
+In-person classes offer real-time feedback and structured socialization opportunities that are hard to replicate remotely. Online, self-paced training programs can be a strong complement (or alternative if local classes aren't available or affordable) — especially for building consistency between sessions or when you want a structured curriculum you can revisit anytime. Our [Brain Training for Dogs review](../brain-training-for-dogs-review/) looks at one online course and when a live class is the better choice.
 
 ## Making the Most of Any Class
 
