@@ -28,6 +28,40 @@ Leash pulling happens because it works — pulling gets your dog where they want
 4. **Use pattern games at the start of the walk.** A few minutes of simple back-and-forth or "find it" games before heading out burns excess energy, which reduces pulling from the first step.
 5. **Choose the right equipment.** A front-clip harness reduces pulling leverage significantly compared to a back-clip harness or flat collar, though it isn't a substitute for training.
 
+## Start Indoors, Then Add Distractions
+
+Loose-leash walking is a skill, and skills are easiest to learn where nothing much is happening. Start in your hallway or living room with the leash on. Walk a few steps, reward your dog for staying near your side, and repeat. Then move to your yard or a quiet street, and only later to parks and busy sidewalks.
+
+If your dog starts pulling every time you move to a harder place, that's a sign to step back to an easier one for a few sessions. Progress usually looks like two steps forward, one step back.
+
+## Choose Rewards That Compete With the Outdoors
+
+Outside, your dog is competing with smells, squirrels and other dogs. Dry kibble that works in the kitchen may not be worth much on the street. Use small, soft, high-value treats for outdoor practice, and reward often at first.
+
+You can also use the environment itself as a reward. When your dog walks nicely for a few steps, say "go sniff" and let them explore a patch of grass. This teaches that a loose leash is the way to get what they want.
+
+## Leash Handling Basics
+
+How you hold the leash matters. Keep it at a consistent length, with a little slack, and hold it close to your body rather than at arm's length. A standard 4–6 foot leash is easier to train with than a retractable leash, which teaches dogs that pulling makes the leash longer. Keep your hand relaxed; constant tension tends to make dogs pull back against it.
+
+## Split Training Walks From Exercise Walks
+
+While your dog is learning, it can help to separate "training walks" from "getting somewhere" walks. On training walks, you follow the rules strictly. When you simply need to get from A to B, use a front-clip harness and a different cue, or give your dog exercise in another way, like a game of fetch in the yard. This keeps your dog from practicing pulling while the new habit forms.
+
+## Track Small Wins
+
+Leash pulling rarely disappears overnight, so measure progress in small steps. Note how far you get from your front door before the first pull, or how many times you stop on a short route. If those numbers improve over a couple of weeks, the training is working, even if walks still aren't perfect. If nothing changes, look at the basics: are you still moving forward while the leash is tight, or using rewards your dog doesn't value outdoors?
+
+## Common Triggers and What to Do
+
+Most dogs pull hardest at predictable moments: leaving the house, approaching a favorite park, or spotting another dog. Plan for these. Practice a few calm repetitions at the front door before you set off, and use the stop-and-go method as you near exciting places. If your dog fixates on other dogs and lunges, increase distance and reward calm looks instead of pushing on.
+
+## Practicing With a Long Line
+
+Some dogs pull because they never get a chance to explore. A long line, used in a safe open space, lets your dog sniff and roam while you still have control. Our [long line training guide](../long-line-training-guide/) explains how to use one safely. Many owners find that pulling on regular walks eases once their dog gets regular chances to explore freely.
+
+If you want a set plan that combines leash skills with impulse-control games, our [Brain Training for Dogs review](../brain-training-for-dogs-review/) covers what one program includes and who it suits.
+
 ## Common Mistakes
 
 - Continuing to walk while the leash is tight — this is the single biggest reason pulling doesn't improve.

@@ -26,6 +26,43 @@ There's no shortcut that skips repetition, but you can potty train significantly
 4. **Supervise or confine — no free roaming.** When you can't watch directly, use a crate or playpen. Unsupervised access to the house is the #1 cause of slow progress.
 5. **Interrupt, don't punish, accidents.** If you catch your puppy mid-accident, a calm "outside!" and quick trip out is enough. Punishment after the fact only teaches your puppy to hide from you, not to hold it.
 
+## A Sample Daily Schedule
+
+Every puppy is different, but a typical day for a young puppy might look like this:
+
+- **First thing in the morning:** straight outside, before breakfast and before you make coffee.
+- **After breakfast:** outside again within 10–15 minutes of eating.
+- **After every nap:** puppies often need to go the moment they wake up, so carry or lead them out right away.
+- **After play or training:** excitement and movement get things going, so build a potty break into the end of every session.
+- **Every 1–3 hours in between,** depending on age, even if nothing has prompted it.
+- **Last thing at night:** one final trip just before bed, kept calm and boring.
+
+Write the schedule down and stick it on the fridge so everyone in the household follows the same plan. A shared schedule is one of the simplest ways to speed things up.
+
+## Learn Your Puppy's Signals
+
+Most puppies show a few signs before they go: sniffing the floor in circles, suddenly wandering off, whining, or heading toward a spot where they've had an accident before. Some stop playing abruptly. When you see any of these, calmly pick your puppy up or lead them straight to the potty spot.
+
+Over time, many puppies start to give their own signal, such as going to the door or looking at you. Reward that heavily by opening the door and taking them out immediately. If you'd like a clearer signal, some owners hang a bell by the door and ring it every time they go out, so the puppy learns to copy it.
+
+## Add a Potty Cue
+
+Once your puppy goes reliably in the right spot, start saying a short, consistent phrase like "go potty" just as they begin. After a couple of weeks of pairing, the phrase helps prompt your puppy to go on cue, which is useful on rainy nights, before car trips, and when you're short on time. Keep the phrase the same for everyone in the family.
+
+## Nighttime Potty Breaks
+
+Very young puppies usually can't make it through the night without a trip outside. Set an alarm rather than waiting for crying, keep the lights low, and go straight to the potty spot and back without play. If your puppy sleeps in a crate, our guide to the [best crate training method](../best-crate-training-method/) covers crate size and placement, which both make nights easier. As your puppy grows, gradually push the alarm later until they sleep through.
+
+## When You Work or Are Away
+
+If nobody can be home for long stretches, plan for midday breaks with a family member, neighbor, or dog walker. Leaving a young puppy confined for longer than they can hold it forces accidents and undoes progress. A puppy-proofed pen with a clearly separate potty area can work as a temporary bridge, but return to the outdoor schedule as soon as you can.
+
+## Bad Weather and Apartment Living
+
+Rain, snow and cold can make puppies reluctant to go, and they may hold it outside and then go as soon as they're back indoors. Keep potty trips short and focused in bad weather: go to the spot, wait a few minutes, and reward generously when your puppy goes. If nothing happens, come back inside, keep your puppy confined or closely supervised for 10–15 minutes, then try again.
+
+In apartments, the walk down stairs or a lift can be too long for a young puppy. Carry them to the potty spot at first, and pick a spot close to your building. Keep an enzymatic cleaner handy for the occasional accident in the hallway.
+
 ## Common Mistakes
 
 - Giving too much freedom too soon, before a consistent pattern is established.
