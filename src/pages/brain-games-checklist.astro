@@ -1,0 +1,371 @@
+---
+// 無料配布物（リードマグネット）: 7-Day Brain Games Starter Checklist
+// メール登録なしで、このページをそのまま読める・印刷できる形にする（登録フォームは監督役が用意してから追加する）
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+
+const base = import.meta.env.BASE_URL;
+const a = (slug: string) => `${base}articles/${slug}/`;
+
+interface Game {
+  name: string;
+  steps: string[];
+  goal: string;
+  link?: { href: string; text: string };
+}
+interface Day {
+  day: number;
+  theme: string;
+  games: Game[];
+}
+
+const days: Day[] = [
+  {
+    day: 1,
+    theme: "Attention and a nose touch",
+    games: [
+      {
+        name: "Name game",
+        steps: [
+          "In a quiet room, say your dog's name once in a happy voice.",
+          "The moment they look at you, mark (\"yes\" or a click) and give a small treat.",
+          "Repeat 5 to 10 times, then stop.",
+        ],
+        goal: "Your dog turns toward you quickly when you say their name.",
+        link: { href: a("teach-puppy-their-name"), text: "Teaching your dog their name" },
+      },
+      {
+        name: "Hand target",
+        steps: [
+          "Hold your flat hand a few inches from your dog's nose.",
+          "When they sniff or bump it, mark and treat.",
+          "Move your hand a little to the left or right between tries.",
+        ],
+        goal: "Your dog touches your hand with their nose on purpose.",
+        link: { href: a("marker-words-vs-clickers"), text: "Marker words vs. clickers" },
+      },
+    ],
+  },
+  {
+    day: 2,
+    theme: "Sniffing and moving targets",
+    games: [
+      {
+        name: "Find it",
+        steps: [
+          "Say \"find it\" and toss one treat on the floor right next to you.",
+          "Once your dog gets the idea, toss treats a bit farther or into a rug or towel.",
+          "Do 8 to 10 tosses.",
+        ],
+        goal: "Your dog searches with their nose as soon as they hear \"find it\".",
+      },
+      {
+        name: "Hand target on the move",
+        steps: [
+          "Repeat yesterday's hand target, then take one step back before offering your hand.",
+          "Mark and treat each touch.",
+          "Build up to a few steps, then to targeting while walking slowly.",
+        ],
+        goal: "Your dog follows your hand to touch it, even when you move.",
+      },
+    ],
+  },
+  {
+    day: 3,
+    theme: "A simple puzzle and self-control",
+    games: [
+      {
+        name: "One-cup shell game",
+        steps: [
+          "Let your dog watch you put a treat under a plastic cup.",
+          "When they nose or paw at the cup, lift it and let them eat the treat.",
+          "Only add a second cup once this is easy.",
+        ],
+        goal: "Your dog works out where the treat is instead of giving up.",
+      },
+      {
+        name: "Closed-hand \"leave it\"",
+        steps: [
+          "Hold a treat in a closed fist near your dog.",
+          "Wait. The moment they back off or look away, mark and give a different treat from your other hand.",
+          "Never open the fist with the tempting treat.",
+        ],
+        goal: "Your dog chooses to move away from your closed hand.",
+        link: { href: a("teach-leave-it-and-drop-it"), text: "Teach \"leave it\" and \"drop it\"" },
+      },
+    ],
+  },
+  {
+    day: 4,
+    theme: "Patience at mealtime and a treasure hunt",
+    games: [
+      {
+        name: "Bowl wait",
+        steps: [
+          "Hold your dog's food bowl at chest height.",
+          "Lower it slowly. If your dog moves toward it, raise it again calmly.",
+          "When you can set it down while your dog stays back, say a release word (\"okay\") and let them eat.",
+        ],
+        goal: "Your dog holds back for a second or two until released.",
+        link: { href: a("teach-dog-to-stay"), text: "Teach your dog to stay" },
+      },
+      {
+        name: "Treasure hunt",
+        steps: [
+          "Put your dog in another room or have someone hold them.",
+          "Hide 5 treats in easy spots in one room (behind a chair leg, beside a door).",
+          "Let them in, say \"find it\", and cheer them on.",
+        ],
+        goal: "Your dog finds all the treats using their nose.",
+      },
+    ],
+  },
+  {
+    day: 5,
+    theme: "Settling down",
+    games: [
+      {
+        name: "Go to your mat",
+        steps: [
+          "Put a mat or towel on the floor. Mark and treat any time your dog steps on it.",
+          "Then wait for all four paws, then for a sit or down on the mat.",
+          "Drop treats on the mat while your dog stays there calmly.",
+        ],
+        goal: "Your dog goes to the mat and relaxes there for a few seconds.",
+        link: { href: a("teach-place-command"), text: "Teach the \"place\" command" },
+      },
+      {
+        name: "Leave it on the floor",
+        steps: [
+          "Put a treat on the floor and cover it with your hand or foot.",
+          "When your dog looks away from it, mark and give a treat from your hand.",
+          "Uncover it a little at a time over several tries.",
+        ],
+        goal: "Your dog leaves a treat on the floor until you say they can have it.",
+      },
+    ],
+  },
+  {
+    day: 6,
+    theme: "Doorways and hide-and-seek",
+    games: [
+      {
+        name: "Wait at the door",
+        steps: [
+          "With your dog on leash at a closed door, open it a few inches.",
+          "If they push forward, close it gently. If they hold back, mark and treat.",
+          "Open a little wider each time, and release with \"okay\" to go through.",
+        ],
+        goal: "Your dog pauses at an open door until released.",
+      },
+      {
+        name: "Hide-and-seek",
+        steps: [
+          "Have someone hold your dog while you step out of sight in another room.",
+          "Call your dog's name once in a happy voice.",
+          "Party when they find you: treats, praise, play.",
+        ],
+        goal: "Your dog runs to find you when called.",
+        link: { href: a("teach-dog-to-come-when-called"), text: "Teach your dog to come when called" },
+      },
+    ],
+  },
+  {
+    day: 7,
+    theme: "Review and pick your favorites",
+    games: [
+      {
+        name: "Best-of round",
+        steps: [
+          "Pick the 3 games your dog enjoyed most this week.",
+          "Play each one for 1 to 2 minutes, adding one small challenge (a new room, a little more distance, a few seconds longer).",
+          "Fill in the notes below.",
+        ],
+        goal: "You know which games your dog loves and what to practice next week.",
+        link: { href: a("how-long-does-it-take-to-train-a-dog"), text: "How long dog training takes" },
+      },
+    ],
+  },
+];
+---
+<BaseLayout
+  title="7-Day Brain Games Starter Checklist (Free, Printable)"
+  description="A free, printable 7-day checklist of short brain games for dogs: name game, hand target, find it, leave it, waiting, settling on a mat, and hide-and-seek."
+>
+  <div class="no-print"><Header /></div>
+  <main>
+    <h1>7-Day Brain Games Starter Checklist</h1>
+    <p class="lead">
+      A free, printable week of short reward-based games for focus, sniffing, and self-control. No sign-up:
+      read it here or print it and stick it on the fridge.
+    </p>
+    <p class="no-print">
+      <button type="button" onclick="window.print()">Print this checklist</button>
+    </p>
+
+    <section class="rules">
+      <h2>Before you start</h2>
+      <ul class="checks">
+        <li><span class="box"></span> Pea-sized treats ready (count them as part of the day's food)</li>
+        <li><span class="box"></span> A marker chosen: the word "yes" or a clicker</li>
+        <li><span class="box"></span> Sessions of 5 to 10 minutes, once or twice a day</li>
+        <li><span class="box"></span> Stop while your dog is still keen, and end on an easy win</li>
+        <li><span class="box"></span> Skip anything that seems to strain your dog's body, and ask your vet if your dog has health or diet issues</li>
+      </ul>
+      <p class="small">
+        These are general starter games, not a treatment plan. If your dog bites, shows aggression, or panics when
+        left alone, talk to your vet and a qualified behavior professional first.
+      </p>
+    </section>
+
+    {days.map((d) => (
+      <section class="day">
+        <h2>Day {d.day}: {d.theme}</h2>
+        {d.games.map((g) => (
+          <div class="game">
+            <h3><span class="box"></span> {g.name}</h3>
+            <ol>
+              {g.steps.map((s) => <li>{s}</li>)}
+            </ol>
+            <p class="goal"><strong>You're done when:</strong> {g.goal}</p>
+            {g.link && <p class="more no-print">More detail: <a href={g.link.href}>{g.link.text}</a></p>}
+          </div>
+        ))}
+        <p class="sessions">
+          Sessions: <span class="box"></span> morning &nbsp; <span class="box"></span> evening &nbsp; Notes: <span class="line"></span>
+        </p>
+      </section>
+    ))}
+
+    <section class="day">
+      <h2>End-of-week notes</h2>
+      <table>
+        <tbody>
+          <tr><th>Favorite game</th><td></td></tr>
+          <tr><th>Hardest game</th><td></td></tr>
+          <tr><th>What to practice next week</th><td></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="next no-print">
+      <h2>What to do after the first week</h2>
+      <ul>
+        <li>Keep rotating your favorite games and make each one a little harder. Our <a href={a("positive-reinforcement-dog-training-guide")}>positive reinforcement guide</a> explains how to raise the difficulty without frustrating your dog.</li>
+        <li>For a specific problem, pick the matching guide, such as <a href={a("calm-a-hyperactive-dog")}>calming a hyperactive dog</a> or <a href={a("stop-dog-counter-surfing")}>stopping counter surfing</a>.</li>
+        <li>If you'd like a longer, structured program built around games like these, read our research-based <a href={a("brain-training-for-dogs-review")}>Brain Training for Dogs review</a> or compare <a href={a("brain-training-for-dogs-alternatives")}>free and paid alternatives</a>.</li>
+      </ul>
+    </section>
+    <p class="small print-only">From Paws &amp; Progress: padthaisushi.github.io/dog-training-tips/</p>
+  </main>
+  <div class="no-print"><Footer /></div>
+</BaseLayout>
+
+<style>
+  .lead {
+    font-size: 1.05rem;
+  }
+  button {
+    background: var(--color-accent);
+    color: #fff;
+    border: 0;
+    border-radius: 6px;
+    padding: 0.7rem 1.2rem;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+  .box {
+    display: inline-block;
+    width: 0.95em;
+    height: 0.95em;
+    border: 2px solid var(--color-text);
+    border-radius: 3px;
+    vertical-align: -0.1em;
+    margin-right: 0.3em;
+  }
+  .checks {
+    list-style: none;
+    padding-left: 0;
+  }
+  .checks li {
+    margin: 0.4rem 0;
+  }
+  .day,
+  .rules {
+    border: 1px solid var(--color-border);
+    background: var(--color-card-bg);
+    border-radius: 10px;
+    padding: 0.5rem 1.25rem 1rem;
+    margin: 1.25rem 0;
+  }
+  .day h2,
+  .rules h2 {
+    font-size: 1.2rem;
+  }
+  .game h3 {
+    font-size: 1.02rem;
+    margin: 1rem 0 0.3rem;
+  }
+  .game ol {
+    margin: 0.3rem 0;
+    padding-left: 1.4rem;
+  }
+  .goal,
+  .more {
+    margin: 0.3rem 0;
+    font-size: 0.92rem;
+  }
+  .sessions {
+    margin-top: 0.8rem;
+    font-size: 0.92rem;
+  }
+  .line {
+    display: inline-block;
+    width: 45%;
+    border-bottom: 1px solid var(--color-muted);
+  }
+  .small {
+    font-size: 0.85rem;
+    color: var(--color-muted);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  th,
+  td {
+    border: 1px solid var(--color-border);
+    padding: 0.6rem;
+    text-align: left;
+    height: 2.4rem;
+  }
+  th {
+    width: 40%;
+  }
+  .print-only {
+    display: none;
+  }
+  @media print {
+    .no-print {
+      display: none !important;
+    }
+    .print-only {
+      display: block;
+    }
+    main {
+      max-width: none;
+      padding: 0;
+    }
+    .day,
+    .rules {
+      break-inside: avoid;
+      border-color: #999;
+    }
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+  }
+</style>

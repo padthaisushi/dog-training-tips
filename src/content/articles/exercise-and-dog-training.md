@@ -47,4 +47,4 @@ If your dog still can't settle after enough activity, see our guides to [calming
 
 ## Putting It All Together
 
-Once exercise needs are genuinely met, training tends to progress faster and stick better — dogs are simply more available to learn. If you want a structured program that accounts for both training and appropriate activity levels, that combined approach tends to produce more consistent, lasting results.
+Once exercise needs are genuinely met, training tends to progress faster and stick better — dogs are simply more available to learn. If you want a structured program that accounts for both training and appropriate activity levels, that combined approach tends to produce more consistent, lasting results. For the mental side of exercise, our free, printable [7-Day Brain Games Starter Checklist](../../brain-games-checklist/) gives you a short sniffing or focus game for each day of the week.

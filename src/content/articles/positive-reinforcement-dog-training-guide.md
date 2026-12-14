@@ -42,4 +42,4 @@ To see how this compares with correction-based methods, read [positive reinforce
 
 ## Building a Full Training Plan
 
-Positive reinforcement is a method, not a complete curriculum — you still need a clear sequence of what to teach and when. If you want a structured, step-by-step program instead of assembling one from scattered tips, that's exactly where a dedicated training course can help.
+Positive reinforcement is a method, not a complete curriculum — you still need a clear sequence of what to teach and when. If you want a structured, step-by-step program instead of assembling one from scattered tips, that's exactly where a dedicated training course can help. For a free first week of reward-based practice, try our printable [7-Day Brain Games Starter Checklist](../../brain-games-checklist/).

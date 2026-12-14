@@ -2,9 +2,11 @@
 title: "Brain Training for Dogs Review: Is It Worth It?"
 description: "An honest look at Brain Training for Dogs: what's inside the 7 levels, what it does well, where it falls short, the price and refund terms, and who it suits."
 publishDate: 2026-12-14
+updatedDate: 2026-12-14
 keywords: ["brain training for dogs review", "brain training for dogs", "is brain training for dogs worth it", "adrienne farricelli brain training for dogs", "brain training for dogs pros and cons", "online dog training course review"]
 offerKey: "primary"
 category: "General Guides"
+reviewKey: "btfd"
 image: "images/og/brain-training-for-dogs-review.png"
 faqs:
   - question: "Is Brain Training for Dogs legit?"
@@ -21,7 +23,7 @@ faqs:
 
 If you've read a few of our training guides, you've seen us mention Brain Training for Dogs, an online course built around short training games. This review explains what you actually get, what it does well, where it falls short, and who should probably skip it.
 
-**How we reviewed it:** We haven't worked through the paid course with our own dog, so this isn't a "my dog's 30-day results" post. It's based on the official sales page and course outline (checked in December 2026) and on how the method lines up with the reward-based training we cover across this site. Where we can't tell something from the outside, we say so.
+**How we reviewed it:** We haven't worked through the paid course with our own dog, so this isn't a "my dog's 30-day results" post. It's a research-based review of the official sales page and course outline (checked on 2026-12-14), compared with the reward-based training we cover across this site. Where we can't tell something from the outside, we say so. The details are in [How We Evaluated It](#how-we-evaluated-it) below.
 
 ## Quick Verdict
 
@@ -90,9 +92,11 @@ The middle levels (High School through University) are the most useful for every
 - A behavior started suddenly, which can point to pain or illness (see your vet first)
 - You want someone to train the dog for you; a course only works if you put in the practice
 
+<!-- cta -->
+
 ## Price and Refund Terms
 
-When we checked in December 2026, the sales page listed a **one-time price of $67** (shown as reduced from a higher "regular" price) for the course and its bonus material. We didn't see a subscription mentioned. The page offers a **60-day money-back guarantee**, and the purchase is processed by ClickBank.
+When we checked on 2026-12-14, the sales page listed a **one-time price of $67** (shown as reduced from a higher "regular" price) for the course and its bonus material. We didn't see a subscription mentioned. The page offers a **60-day money-back guarantee**, and the purchase is processed by ClickBank.
 
 Prices and offers on sales pages change, so confirm the details at checkout. If you buy, write down the purchase date so you can decide about a refund in good time.
 
@@ -115,6 +119,20 @@ These options aren't either-or. Many owners get the most out of a course by usin
 4. **Use a marker.** A clicker or a marker word makes your timing clearer. See [marker words vs. clickers](../marker-words-vs-clickers/) if you haven't picked one yet.
 5. **Pair games with management.** Games build skills, but you still need gates, leashes, and clear counters while the skills grow.
 6. **Track small wins.** Our guide to [how long dog training takes](../how-long-does-it-take-to-train-a-dog/) explains why weekly checks beat daily judgments.
+
+**Not ready to buy?** Our free, printable [7-Day Brain Games Starter Checklist](../../brain-games-checklist/) gives you a week of short focus and impulse-control games to try first. If your dog enjoys them, a structured course like this one is a natural next step; if not, you've lost nothing.
+
+## How We Evaluated It
+
+This is a research-based review, not a hands-on test. Here's exactly what that means:
+
+- **What we checked:** The official sales page, opened through its direct address rather than an affiliate link, on 2026-12-14. We noted the price, the guarantee, the contents list, and the outline of the seven levels.
+- **What we didn't do:** We haven't bought the course or worked through it with a dog, so we don't report results, timelines, or "before and after" stories. We also don't repeat the customer stories on the sales page, because we can't check them.
+- **How the score works:** We rate five criteria from 0 to 10 based on what we could confirm, and the overall score is their simple average. Hype on the sales page lowers the "sales page honesty" score; it never raises anything else.
+- **What we earn:** We get the same commission whatever score we give, so a higher score doesn't pay us more. Because we haven't used the course, we don't give any criterion more than 8.
+- **When we update:** Sales pages change. We recheck the price and guarantee from time to time and change the "price checked" date when we do.
+
+Our [How We Review](../../how-we-review/) page explains the same rules for every review on this site.
 
 ## The Bottom Line
 

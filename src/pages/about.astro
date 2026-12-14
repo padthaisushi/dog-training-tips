@@ -7,23 +7,66 @@ const base = import.meta.env.BASE_URL;
 ---
 <BaseLayout
   title="About Paws & Progress"
-  description="Why we write about dog training and how we choose the resources we recommend."
+  description="Who writes Paws & Progress, what the site is for, how we write our guides, and how we disclose reviews of products we haven't used."
 >
   <Header />
   <main>
     <h1>About Paws & Progress</h1>
+    <p class="updated">Last updated: December 14, 2026</p>
+
+    <h2>What this site is for</h2>
     <p>
-      Paws & Progress is a small, independent site focused on one thing: practical dog
-      training advice that actually works for everyday owners. No fluff, no filler —
-      just step-by-step guides for the problems real dogs and their people run into.
+      Paws & Progress is a small, independent site with practical, reward-based dog training guides for
+      everyday owners. We focus on the problems people actually search for at home: pulling on the leash,
+      jumping, barking, house training, crate training, and teaching basic cues.
     </p>
+
+    <h2>Who writes it</h2>
     <p>
-      We research each topic carefully and link out to training programs and products
-      we believe are genuinely useful. Some of those links are affiliate links, which
-      means we may earn a small commission if you make a purchase — at no extra cost to
-      you. See our <a href={`${base}privacy/`}>Privacy &amp; Affiliate Disclosure</a> page for
-      details.
+      Articles are written and edited by the <strong>Paws & Progress Editorial Team</strong>. We aren't a
+      veterinary practice or a training school, and nothing on this site replaces advice from your vet or a
+      qualified professional who can see your dog in person. When a problem involves biting, aggression,
+      panic when left alone, or a sudden change in behavior, our guides say so and point you to a vet first.
+    </p>
+
+    <h2>How we write our guides</h2>
+    <ul>
+      <li><strong>Reward-based methods only.</strong> We don't recommend shock collars, prong collars, or "dominance" ideas.</li>
+      <li><strong>Research, not stories.</strong> Our guides are based on widely used reward-based training practice. We don't invent "my dog did this in three days" stories or quote testimonials we can't check.</li>
+      <li><strong>General timelines, clearly labeled.</strong> Where we give numbers (session length, how long training takes), we describe them as rough guides, because every dog is different.</li>
+      <li><strong>Updated when things change.</strong> Articles we've reviewed again show an "Updated" date at the top.</li>
+    </ul>
+
+    <h2>Reviews of products we haven't used</h2>
+    <p>
+      Some of our reviews cover paid training programs we haven't bought and worked through with our own
+      dog. When that's the case, the review says so near the top, the score is labeled as research-based, and
+      we only report what we could confirm from the official sales page and other public information. We
+      never describe results we haven't seen. Our <a href={`${base}how-we-review/`}>How We Review</a> page
+      explains the method and how scores are calculated.
+    </p>
+
+    <h2>How the site makes money</h2>
+    <p>
+      Some links on this site are affiliate links, including links to Brain Training for Dogs through
+      ClickBank. If you buy through one, we may earn a commission at no extra cost to you. The commission is
+      the same whatever score we give, and every review lists the cases where you'd be better off with
+      something else. Affiliate links are marked as sponsored. See our
+      <a href={`${base}privacy/`}>Privacy &amp; Affiliate Disclosure</a> for details.
+    </p>
+
+    <h2>Free resources</h2>
+    <p>
+      Our printable <a href={`${base}brain-games-checklist/`}>7-Day Brain Games Starter Checklist</a> is free
+      to read and print, with no sign-up.
     </p>
   </main>
   <Footer />
 </BaseLayout>
+
+<style>
+  .updated {
+    color: var(--color-muted);
+    font-size: 0.9rem;
+  }
+</style>

@@ -1,0 +1,89 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+
+const base = import.meta.env.BASE_URL;
+---
+<BaseLayout
+  title="How We Review: Editorial Policy"
+  description="How Paws & Progress reviews dog training programs: what we check, how scores are calculated, and how we disclose products we haven't used."
+>
+  <Header />
+  <main>
+    <h1>How We Review: Our Editorial Policy</h1>
+    <p class="updated">Last updated: December 14, 2026</p>
+    <p>
+      This page explains how we review paid dog training programs, such as our
+      <a href={`${base}articles/brain-training-for-dogs-review/`}>Brain Training for Dogs review</a>, and what
+      our scores do and don't mean.
+    </p>
+
+    <h2>Research-based, and labeled as such</h2>
+    <p>
+      Our current reviews are <strong>research-based</strong>. We haven't bought the programs and worked
+      through them with our own dog, and every review says this near the top. We don't write
+      "my dog's 30-day results" posts, invent before-and-after stories, or quote testimonials from sales pages,
+      because we can't check them.
+    </p>
+
+    <h2>What we check</h2>
+    <ul>
+      <li>
+        <strong>The official sales page,</strong> opened through its direct address rather than an affiliate
+        link, for the price, the guarantee, and the contents list. Each review shows the date we checked it
+        ("Price checked").
+      </li>
+      <li><strong>The course outline and the author's stated credentials,</strong> as published by the seller.</li>
+      <li>
+        <strong>Whether the methods match mainstream reward-based training,</strong> the same approach we use in
+        all our guides.
+      </li>
+    </ul>
+    <p>
+      We treat everything on a sales page as the seller's claim. Where we can't confirm something from the
+      outside, such as how much of a course is on video, we say so instead of guessing.
+    </p>
+
+    <h2>How scores work</h2>
+    <ul>
+      <li>We rate each program on several criteria from 0 to 10, such as content depth, ease of following, value for the price, guarantee and support, and sales page honesty.</li>
+      <li>The overall score is the <strong>simple average</strong> of those criteria, rounded to one decimal place. We show every criterion and a short reason, so you can weigh them differently.</li>
+      <li>Because we haven't used the product, <strong>we cap each criterion at 8</strong>. A research-based review can't earn the top marks a hands-on test could.</li>
+      <li>Hype, urgency, and claims that can't be checked lower the "sales page honesty" score. They never raise any other score.</li>
+      <li>We don't score alternatives we haven't checked on the same basis. Comparison articles describe them without made-up numbers.</li>
+    </ul>
+
+    <h2>Affiliate links and independence</h2>
+    <p>
+      We earn a commission if you buy through some links, at no extra cost to you. The commission is the same
+      whatever score we give. Every review includes a "who should skip it" section and the cases where an
+      alternative, a vet, or an in-person professional is the better choice. Affiliate links are marked as
+      sponsored. More in our <a href={`${base}privacy/`}>Privacy &amp; Affiliate Disclosure</a>.
+    </p>
+
+    <h2>Safety first</h2>
+    <p>
+      No course is a substitute for a vet or a qualified behavior professional. If your dog bites, shows
+      aggression, panics when left alone, or changes behavior suddenly, start there.
+    </p>
+
+    <h2>Keeping reviews current</h2>
+    <p>
+      Sales pages change often. We recheck prices and guarantees from time to time and update the
+      "Price checked" and "Updated" dates when we do. Always confirm the price at checkout.
+    </p>
+
+    <p>
+      Who we are and what the site is for: <a href={`${base}about/`}>About Paws & Progress</a>.
+    </p>
+  </main>
+  <Footer />
+</BaseLayout>
+
+<style>
+  .updated {
+    color: var(--color-muted);
+    font-size: 0.9rem;
+  }
+</style>
