@@ -50,7 +50,7 @@ Guests are hard because everything happens at once: the bell, the voices, and a 
 4. Once your guest is seated and your dog is loose and relaxed, let your dog approach if they choose to.
 5. Give your dog a break in another room before they get tired.
 
-Practice the doorbell separately, without a visitor, until the sound predicts a treat on the mat. Our guide to the ["place" command](../teach-place-command/) covers that step by step.
+Practice the doorbell separately, without a visitor, until the sound predicts a treat on the mat. Our guide to the ["place" command](../teach-place-command/) covers that step by step. If your dog tries to slip out while the door is open, see [how to stop a dog from bolting out the door](../stop-dog-bolting-out-the-door/).
 
 ## Handling Strangers on Walks
 

@@ -30,7 +30,7 @@ Jumping is almost always an excitement and attention-seeking behavior — and it
 
 ## Set Up the Front Door for Success
 
-The door is where most jumping happens, so manage it before guests arrive. Keep a leash by the door, or use a baby gate so your dog can see visitors without being able to reach them. Some owners send their dog to a mat a few steps back from the door and reward them for staying there while the door opens.
+The door is where most jumping happens, so manage it before guests arrive. Keep a leash by the door, or use a baby gate so your dog can see visitors without being able to reach them. Some owners send their dog to a mat a few steps back from the door and reward them for staying there while the door opens. If your dog tends to dash outside instead, our guide to [stopping a dog from bolting out the door](../stop-dog-bolting-out-the-door/) covers teaching a door "wait."
 
 Management isn't cheating. Every greeting where your dog gets to jump is another rehearsal of the old habit. By preventing those rehearsals while you train, you make the new behavior much easier to learn.
 
