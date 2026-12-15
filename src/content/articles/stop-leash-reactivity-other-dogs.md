@@ -36,6 +36,51 @@ Every reactive dog has a distance from a trigger (another dog) at which they can
 
 A dog who can turn back to you on cue is much easier to move away from a trigger. Practice [teaching your dog their name](../teach-puppy-their-name/) and a reliable [recall](../teach-dog-to-come-when-called/) in quiet places first, and use our [leash pulling guide](../leash-pulling-training-techniques/) to keep everyday walks calmer between training sessions.
 
+## Read the Early Signs
+
+Barking and lunging are the end of a sequence, not the start. Most dogs show smaller signals first, and catching those gives you time to act:
+
+- Ears forward, mouth suddenly closed, body going still or stiff
+- Staring at the other dog and not blinking or looking away
+- Slowing down, crouching, or pulling toward the trigger
+- Taking treats roughly, or refusing food they normally love
+
+A dog who notices another dog, then looks away or sniffs the ground, is still below threshold. A dog who stares and ignores a treat is close to the edge. When you see that, add distance right away instead of waiting to see what happens.
+
+## The "Look at That" Game
+
+This is a simple way to run step 2 of the plan on a real walk:
+
+1. Stand at a distance where your dog can see another dog and still eat.
+2. The moment your dog looks at the other dog, say your marker word or click.
+3. Feed the treat close to your leg, so your dog turns away from the trigger to get it.
+4. Repeat a few times, then walk away while your dog is still calm.
+
+After enough repetitions, many dogs start to glance at the other dog and then turn back to you by themselves. That quick check-in is the habit you want. If your dog can't turn away for the treat, you're too close.
+
+## Practice the U-Turn Before You Need It
+
+An emergency exit only works if your dog already knows it. Start in your hallway or yard with nothing going on. Say a cheerful cue such as "this way," turn around, and reward your dog for catching up with you. Repeat until they spin around happily as soon as they hear it.
+
+Then practice it on quiet streets at random moments, not only when another dog appears. If the cue is only used around triggers, it can become a warning that something scary is coming. Keep the leash loose as you turn, since a sudden tight leash can add to the tension.
+
+## Set Up Easier Practice Sessions
+
+Ordinary walks are unpredictable, so plan some sessions where you control the distance:
+
+- **Use a wide, open place.** The far side of a large parking lot or a field near a walking path lets you see dogs early and move away easily.
+- **Recruit a calm helper dog.** A friend with a relaxed dog can stand still, far away, while you work. Standing still is easier for your dog than a dog walking toward you.
+- **Keep it short.** Five to ten minutes of good repetitions is plenty.
+- **Leave rest days.** After a bad encounter, your dog may stay on edge for a while. A quiet day with sniffing and indoor games is better than another busy walk.
+
+## Track Distance, Not Perfect Walks
+
+Write down three things after each session: the closest distance at which your dog stayed calm, how many times they reacted, and how quickly they settled afterward. A shorter recovery time is often the first sign of progress, even before the reactions become less frequent.
+
+## Choosing the Right Kind of Help
+
+Mild frustration often improves with the plan above. A dog who reacts at long distances, or who seems frightened, usually needs someone who can watch in person. Our comparison of [online courses, classes, and private trainers](../brain-training-for-dogs-alternatives/) explains what each one can and can't do, including why a busy group class may be too much for a reactive dog.
+
 ## Common Mistakes
 
 - Forcing greetings to "get it over with," which almost always backfires and increases reactivity.

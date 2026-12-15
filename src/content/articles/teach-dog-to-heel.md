@@ -34,6 +34,45 @@ A loose leash walk just means no tension on the leash — your dog can sniff, wa
 
 If your dog pulls hard most of the time, start with our [leash pulling techniques](../leash-pulling-training-techniques/) before working on a formal heel. To choose how you mark the right position, see [marker words vs. clickers](../marker-words-vs-clickers/). And for dogs who lunge at other dogs, heeling alone won't fix it — read our [leash reactivity guide](../stop-leash-reactivity-other-dogs/).
 
+## Set Up Your First Sessions
+
+Choose a place with few distractions and enough room to walk ten steps in a straight line. A hallway, garage, or quiet driveway works well. Use a standard leash with a little slack, and have a handful of small, soft treats ready on the side where your dog will walk.
+
+Decide exactly what "heel" means before you begin. A common picture is your dog's shoulder level with your leg, facing forward, close enough to touch but not leaning on you. If several people walk the dog, agree on the same side and the same cue word. Changing the rules from person to person is one of the quickest ways to confuse a dog.
+
+## Where You Deliver the Treat Matters
+
+Dogs drift toward the place where food appears. If you reward from your opposite hand, your dog will learn to curl around in front of you, and you'll trip over them. Feed with the hand nearest your dog, right beside the seam of your pants, at your dog's nose height.
+
+For a small dog, bending down for every treat is hard work. You can drop the treat right next to your foot, or put a smear of soft food on the end of a long wooden spoon, so your dog stays in position instead of jumping up.
+
+## A Simple Two-Week Progression
+
+Treat this as a guide, not a deadline. Move on only when your dog gets it right most of the time.
+
+1. **Days 1–3:** Standing still in position, then one step, with a reward every time.
+2. **Days 4–6:** Two to five steps, changing the number so your dog can't predict when the reward will come.
+3. **Days 7–9:** Ten steps, with slow and fast walking mixed in.
+4. **Days 10–12:** Gentle turns away from your dog first, then turns toward them, and a sit when you stop.
+5. **Days 13–14:** The same exercises on a quiet street, going back to short distances and frequent rewards.
+
+Two or three sessions of about five minutes a day are better than one long one.
+
+## Teach a Clear Release Word
+
+Your dog needs to know when heeling ends. Pick a word such as "free" or "go sniff," say it, then let the leash go slack and allow your dog to explore. Without a release, dogs decide for themselves when the job is over, and the position falls apart a little earlier each time.
+
+The release is also a reward. Ask for ten good steps past a distracting spot, then send your dog off to sniff a hedge. Many dogs work harder for that than for another treat.
+
+## Fixing Common Position Problems
+
+- **Forging ahead:** Reward sooner, before your dog passes your leg, and practice turning away from them so they have to catch up.
+- **Lagging behind:** Walk faster, use a happier voice, and check that your dog isn't tired, worried, or sore. See your vet if lagging is new.
+- **Swinging wide:** Practice alongside a wall or fence, so there's only room for a straight position.
+- **Looking around constantly:** The place is too hard for now. Move somewhere quieter.
+
+Attention is what holds a heel together, and you can build it away from walks as well. Our [Brain Training for Dogs review](../brain-training-for-dogs-review/) describes one course whose early levels include target and attention games, along with who should skip it.
+
 ## Common Mistakes
 
 - Expecting heel position for an entire walk, which is unnecessary and can make walks feel like constant work for both of you.

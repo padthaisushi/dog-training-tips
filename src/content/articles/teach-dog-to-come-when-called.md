@@ -32,6 +32,49 @@ Most weak recalls come from one root cause: the cue got used mostly in situation
 4. **Add distance and distractions gradually.** Practice in the yard, then a quiet park, then busier areas — always on a [long line](../long-line-training-guide/) until reliability is proven.
 5. **Use a long line, not off-leash, during training.** A 15–30 foot training lead lets you enforce the cue without chasing your dog if they ignore it. If your dog bolts after moving things, pair recall work with our guide on [how to stop a dog from chasing cars or bikes](../stop-dog-chasing-cars-or-bikes/).
 
+## Three Games That Build a Fast Recall
+
+Short games teach your dog that coming to you is fun, which matters more than strict drilling.
+
+- **Ping-pong recall.** Two people stand a few steps apart, take turns calling the dog, and reward each arrival. Move farther apart as your dog speeds up.
+- **Hide-and-seek.** While your dog is busy in another room, hide, call once, and throw a small party when they find you.
+- **Run away.** Call your dog, then jog a few steps in the opposite direction. Most dogs love to chase, so your movement pulls them toward you.
+
+Play for two or three minutes at a time and stop while your dog still wants more. Keep children's games calm, and have an adult hand out the treats.
+
+## Reward the Collar Grab
+
+Many dogs come back but dance just out of reach, because a hand on the collar has always meant the end of the fun. Train that part separately. Touch the collar lightly, give a treat, and let go. Work up to holding the collar for a couple of seconds, then clipping on the leash, feeding, and unclipping it again.
+
+From then on, finish every recall the same way: your dog arrives, you take the collar gently, and then the treat appears. In an emergency, a dog who lets you take hold is much safer than one who only comes close.
+
+## Teach a Separate Emergency Recall
+
+It's worth having one special cue that you save for real danger, such as an open gate near a road. Choose a word or whistle you never use in daily life. A few times a week, at home, give that signal and immediately serve something wonderful, like small pieces of plain cooked chicken, for several seconds in a row.
+
+Don't use this cue for bath time, nail trims, or leaving the park, and don't test it for fun around heavy distractions. Its value comes from always meaning something great. It isn't a guarantee, so a leash or long line is still the right choice near traffic.
+
+## Use a Distraction Ladder
+
+List the things that pull your dog's attention, from easiest to hardest. For example:
+
+1. An empty room at home
+2. Your yard, with nothing happening
+3. A quiet field with interesting smells
+4. A person walking in the distance
+5. Another dog far away
+6. A dog playing nearby, or wildlife
+
+Work on one step at a time, on a long line. If your dog responds quickly to nearly every call over several sessions, move up one step. If they ignore you twice in a row, the step is too hard: move farther from the distraction and make it easier.
+
+## What to Do When Your Dog Ignores You
+
+Call once, then wait a second or two. If nothing happens, don't repeat the word. Make a kissing noise, clap, or move away to get their attention, and reward if they turn. If that fails, walk along the long line and calmly guide your dog back with you. Afterward, ask yourself whether the reward was good enough and whether the distraction was too close.
+
+## Keep the Skill Alive
+
+Recall fades if it's never paid. Once your dog is reliable, keep calling them for no reason several times on each walk, reward well, and send them off again. If you'd like outside help, our [guide to online courses, classes, and trainers](../brain-training-for-dogs-alternatives/) compares ways to get structure or feedback.
+
 ## Common Mistakes
 
 - Calling a dog to end something they enjoy every single time.
