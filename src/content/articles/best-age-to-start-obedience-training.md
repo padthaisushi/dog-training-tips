@@ -35,6 +35,57 @@ A common myth is that formal training should wait until 6 months old. In reality
 4. **Practice in different locations early.** A "sit" learned only in the kitchen doesn't reliably transfer to the backyard or a walk without separate practice.
 5. **Adjust expectations to age, not ambition.** A 10-week-old puppy has a shorter attention span than a 6-month-old — that's normal, not a training failure.
 
+## Signs Your Puppy Is Ready for the Next Step
+
+Age gives you a rough idea of what to expect, but your puppy's behavior is a better guide. Move on when your puppy:
+
+- Responds to the current cue the first time, in most tries, in a quiet room
+- Stays interested for the whole session and comes back for more
+- Can do it when you stand up, turn slightly, or have no treat showing in your hand
+- Recovers quickly from small surprises, such as a door closing
+
+If one of these is missing, stay where you are for a few more days. Two puppies from the same litter can progress at very different speeds, and neither one is behind.
+
+## A Sample Training Day for a Young Puppy
+
+You don't need a block of free time. Attach tiny sessions to things you already do:
+
+- **Morning:** after the first potty trip, say your puppy's name and reward them for looking at you.
+- **Breakfast:** use part of the meal to practice sit.
+- **Midday:** toss a few pieces of food into the crate and let your puppy walk in and out with the door open.
+- **Afternoon:** let your puppy explore one new thing, such as a mat with a different texture, at their own pace.
+- **Evening:** play a short hand-target game, then settle down for the night.
+
+Leave plenty of sleep between these. Young puppies need a lot of rest, and a tired puppy often bites and races around instead of lying down.
+
+## What Can Wait Until Later
+
+Some skills are easier when your dog is more mature. There's no harm in leaving these for now:
+
+- **Long stays.** A few seconds is plenty for a young puppy.
+- **A formal heel.** Aim for a loose leash first. Precise position can come later.
+- **Off-leash recall in open areas.** Practice indoors, in a fenced yard, or on a long line.
+- **Jumping and other high-impact tricks.** Growing joints need care, so ask your vet when these are safe for your dog's breed and size.
+
+House manners, gentle handling, and being comfortable around people and everyday sounds matter more in the early months.
+
+## When Your Teenage Dog Seems to Forget Everything
+
+Many owners hit a rough patch during adolescence. A dog who came running last month now stops to sniff, and a solid sit disappears when another dog walks by. This is common, and it doesn't mean the early work was wasted.
+
+1. **Go back a step.** Practice in easier places and reward generously again.
+2. **Use a leash or a long line** so ignoring you doesn't pay off.
+3. **Give more outlets.** Sniffing walks, food puzzles, and short games help with extra energy.
+4. **Keep the rules the same.** If jumping wasn't allowed at three months, it isn't allowed now.
+
+## Starting With a Newly Adopted Adult
+
+Give an adult dog some time to settle before you expect much. In the first days, stick to a steady routine, show them where to rest and go to the toilet, and reward any calm choice. Then start with name response, sit, and a hand target, just as you would with a puppy.
+
+Don't assume your dog knows common cues, or that they learned the same words you use. Test each one kindly and teach it from the beginning if needed. If a cue or an object seems to frighten your dog, drop it and try another way.
+
+If you'd like a set order to follow at home, our [Brain Training for Dogs review](../brain-training-for-dogs-review/) looks at one course whose early games suit most puppies and adult dogs, and explains who should skip it.
+
 ## Common Mistakes
 
 - Waiting for a "formal class age" before doing any training at all.

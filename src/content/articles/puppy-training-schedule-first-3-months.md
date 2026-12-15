@@ -40,6 +40,62 @@ Increase exposure to new sounds, surfaces, and people in short, positive doses. 
 
 Start practicing known cues in new locations to build generalization, introduce "stay" with very short durations, and begin structured leash walking practice outside the home. Crate tolerance should be extending toward a few calm hours by this stage.
 
+## A Simple Daily Rhythm
+
+The weekly plan tells you what to teach. A daily rhythm makes sure it happens. Repeat this loop through the day:
+
+1. **Wake up and go straight outside** for a potty trip. Reward right after your puppy goes.
+2. **Eat or train.** Use part of the meal for a short session.
+3. **Play or explore** under supervision.
+4. **Potty again,** then settle in the crate or pen for a nap.
+
+Your puppy's age and bladder control will change how long each loop lasts. The order is what helps, because your puppy starts to predict what comes next. If biting and zooming get worse, try a nap before you try more exercise.
+
+## What a Three-Minute Session Looks Like
+
+Short sessions only work if you're ready before you call your puppy over.
+
+- **Before:** count out ten tiny treats and decide on one skill.
+- **First minute:** do a few easy repetitions your puppy already knows.
+- **Second minute:** practice the new skill, rewarding each good try.
+- **Last minute:** finish with something easy, then release your puppy to play.
+
+When the treats run out, you're done. If your puppy wanders off early, the session was too long, the room was too busy, or the food wasn't interesting enough. Change one of those next time.
+
+## Handling Practice to Add Each Week
+
+Vet visits, nail trims, and baths are easier for a dog who learned early that being touched is safe. Add a minute of this to your routine from the first weeks:
+
+- Touch an ear, give a treat. Touch a paw, give a treat.
+- Lift a lip for a moment, then reward.
+- Let your puppy sniff the brush or nail clippers, and reward without using them.
+- Clip on the collar, harness, and leash indoors, then take them off again.
+
+Go slowly enough that your puppy stays loose and wiggly. If they pull away, do less next time instead of holding on.
+
+## A Gentle Socialization Checklist
+
+Socialization means good experiences with new things, not meeting as many dogs and people as possible. Spread these over the weeks, and follow your vet's advice on where it's safe to go:
+
+- **People:** adults and calm children, people with hats, beards, umbrellas, or walking aids
+- **Sounds:** the vacuum in another room, traffic from a distance, quiet recordings of storms
+- **Surfaces:** grass, tile, gravel, a metal grate, a wobbly cushion
+- **Places:** a parked car, a friend's home, a bench where your puppy can watch the world go by
+
+Let your puppy choose whether to approach. Pair new things with food, and move farther away if your puppy freezes, hides, or refuses a treat.
+
+## How to Tell When to Move On
+
+Treat the week numbers as suggestions. Before you add the next skill, check that your puppy gets the current one right most of the time, on the first ask, in two different rooms.
+
+A few lines in a notebook help: the date, what you practiced, what went well, and any potty accidents. After a couple of weeks, you'll see patterns that are easy to miss day to day, such as accidents that always happen after evening play.
+
+## If You Fall Behind
+
+Illness, travel, and busy weeks happen. You don't need to start over. Go back to the last skill that was solid, practice it for a day or two, and carry on from there. When time is short, protect potty trips, sleep, and calm exposure to the world first. Tricks and polished cues can wait.
+
+If you're unsure whether you need a class, an online plan, or just a few free guides, see our [comparison of puppy and dog training options](../brain-training-for-dogs-alternatives/).
+
 ## Common Mistakes Across This Period
 
 - Trying to teach five new cues at once instead of building one solid skill before adding the next.

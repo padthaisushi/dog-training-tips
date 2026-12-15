@@ -32,6 +32,57 @@ Verbal praise varies in tone and timing every time you say it, which makes it a 
 4. **Add the cue word later.** Once your dog offers the behavior reliably for the click, start saying "sit" just before they do it, so the word becomes the trigger.
 5. **Fade the clicker gradually.** Over time, you can move to intermittent rewards and phase out the clicker for well-established behaviors, using it mainly for teaching new ones.
 
+## Before You Start: What You Need
+
+- **A clicker.** A simple box or button style works. A wrist strap keeps it handy.
+- **Small, soft treats.** Pea-sized pieces your dog can swallow quickly keep the session moving.
+- **A pouch or bowl.** Keep treats within reach but out of your hand, so your dog listens for the click instead of watching your fingers.
+- **A quiet room.** Put away toys and other pets for the first few sessions.
+
+Hold the clicker at your side or behind your back. Never click close to your dog's ears, because the sound is sharper than it seems from arm's length.
+
+## Practice Your Timing Without Your Dog
+
+The click has to land while the behavior is happening, and that is a skill you can practice alone. Ask someone to bounce a ball, and click each time it touches the floor. You can also click every time a person on TV blinks or turns their head.
+
+It feels silly, but it lets you make your mistakes where they don't confuse your dog. Next, practice the full sequence: click, pause, then reach for a treat. If your hand moves toward the food before the click, slow down until the two actions are clearly separate.
+
+## Three Ways to Get a Behavior to Click
+
+You can only click something your dog does. There are three common ways to get there:
+
+1. **Capturing.** Wait for your dog to do it naturally, such as lying down on a mat, and click the moment it happens. This is great for calm behavior.
+2. **Luring.** Use a treat to guide your dog into position, click, then reward. Drop the lure after a few repetitions so it doesn't become part of the cue.
+3. **Shaping.** Click small steps toward a final goal. To teach your dog to go to a bed, click a glance at it, then a step toward it, then one paw on it, then all four.
+
+Beginners usually find luring and capturing easiest. Shaping takes more patience, but it teaches your dog to try things and think.
+
+## A Simple First-Week Plan
+
+Keep each session to a few minutes, once or twice a day.
+
+- **Days 1–2:** Charge the clicker, then test whether your dog turns toward you at the sound.
+- **Days 3–4:** Click and treat for sit, using a lure only if you need it.
+- **Day 5:** Repeat sit in another room. Expect it to look a little rusty at first.
+- **Day 6:** Start saying "sit" just before your dog does it.
+- **Day 7:** Try something new, such as touching your palm with their nose.
+
+If a step isn't working, stay on it for another day. The calendar matters much less than whether your dog looks keen and is getting most repetitions right.
+
+## Troubleshooting
+
+- **Your dog runs off after the click.** That's fine. The click ends the behavior, so your dog is free to move. Deliver the treat where you'd like them to be next.
+- **Your dog stares at the treat pouch.** Move the food to a shelf or behind you, and click for looking away from it.
+- **Your dog offers every trick at once.** Wait quietly, click only the one you want, and keep sessions shorter.
+- **Progress stalls.** You may be asking for too much. Go back to the last step your dog got right and make the next one smaller.
+- **Your dog loses interest.** Check whether they're tired, full, or distracted, and stop for now.
+
+## When a Clicker Isn't the Best Tool
+
+A clicker is for teaching, not for every situation. It's awkward when you're managing a leash, treats, and a door at the same time, and it can be confusing when two dogs are working side by side and both hear the same sound. It also isn't a recall signal. Clicking to call your dog over rewards whatever they were doing when they heard it.
+
+For fear or aggression, the clicker can be part of a plan, but the plan itself should come from your vet and a qualified behavior professional.
+
 ## Common Mistakes
 
 - Clicking too late, after the behavior has already ended.
