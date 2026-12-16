@@ -58,6 +58,17 @@ For one or two weeks, note the time and trigger each time your dog barks at the 
 
 Window barking often spreads: one dog starts, and the others run over to join in. Work with each dog separately at first, with the other dogs in a different room, so each one can learn the check-in response without the group excitement. Once each dog does well alone, practice with two dogs together, with a second person handing out treats if possible. Management matters even more in a multi-dog home, because the dogs keep each other going when no one is around.
 
+## Adding a "Quiet" Cue Later
+
+A quiet cue is useful, but teach it after the check-in habit is in place, not in the middle of a barking fit.
+
+1. Wait for a mild trigger that produces only one or two barks.
+2. When your dog pauses, even for a second, say "quiet" once in a normal voice, and give a treat.
+3. Repeat over many short sessions, and slowly wait for a longer pause before you reward.
+4. Say the word just before you expect the pause, so it becomes a cue and not a comment.
+
+If your dog keeps barking after you say it, don't repeat the word louder. Move them away from the window, and try again later with something easier. The cue should always predict something good, so avoid using it as a warning.
+
 ## Common Mistakes
 
 - Yelling "quiet," which can sound like joining in and may increase arousal rather than reduce it.
@@ -69,3 +80,5 @@ If your dog also barks at people on walks or at the door, see [how to stop a dog
 ## Realistic Expectations
 
 Because window barking is usually deeply reinforced by its own "success," expect several weeks of consistent management and training before you see a real reduction. If it doesn't improve with consistent effort, a structured training program can help identify what's maintaining the behavior and build a more targeted plan.
+
+Our comparison of [Brain Training for Dogs alternatives](../brain-training-for-dogs-alternatives/) looks at free and paid ways to get that structure.

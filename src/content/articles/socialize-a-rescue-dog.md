@@ -34,6 +34,62 @@ Many shelters and rescue groups recommend a "3-3-3" adjustment window (roughly 3
 
 If your dog is still hiding or flinching at home, start with [building trust with a fearful rescue dog](../build-trust-with-fearful-rescue-dog/) first. For barking or lunging at other dogs on walks, see our guide to [leash reactivity](../stop-leash-reactivity-other-dogs/).
 
+## What Socialization Means for an Adult Dog
+
+With puppies, socialization means gentle first experiences with the world. With an adult rescue, you are often changing how your dog feels about things they already have opinions on. That calls for a different goal. You aren't trying to create a dog who greets everyone. You are trying to build a dog who can notice a stranger, a bicycle, or another dog and stay comfortable.
+
+For some rescue dogs, success looks like walking past people without worry. For others, it is having two or three trusted friends. Both are good lives, and deciding what matters in your own household makes the work far less stressful.
+
+## Make a List of Triggers
+
+Before you plan any outings, spend a week simply watching. Write down what your dog notices and how they react:
+
+- **What was it?** Be specific. "Men in hats" or "dogs running" tells you more than "people" or "dogs."
+- **How far away was it?**
+- **What did your dog do?** Perhaps they looked and moved on, froze, hid, barked, or refused food.
+- **How long did they take to relax again?**
+
+Then sort the list from easiest to hardest. Begin with the easiest item, and leave the hardest for much later. This also gives you clear notes to share if you decide to work with a professional.
+
+## How to Run a Short Session
+
+Here is what one calm session might look like:
+
+1. Choose a place where you can easily move away, such as the far edge of a quiet park.
+2. Stand where your dog can see the trigger but still takes treats and responds to you.
+3. Each time your dog looks at the trigger, give a treat. When the trigger goes away, the treats stop.
+4. After a few minutes, walk away and let your dog sniff.
+5. Go home before they get tired.
+
+If your dog stops eating, stares, or pulls to leave, you are too close. Increase the distance at once and make the next session easier. Leave quiet days between outings, so any stress has time to fade.
+
+## Meeting New People Safely
+
+Most well-meaning visitors do too much. Give them simple instructions before they come in:
+
+- Ignore the dog at first: no reaching, leaning over, or staring.
+- Sit down, turn slightly sideways, and talk normally.
+- Toss treats a little way off instead of offering them by hand, so your dog can take the food without having to come close.
+- If the dog chooses to come over, pet the chest or side briefly, then stop and see whether they ask for more.
+
+Keep a quiet room ready, and let your dog leave whenever they like. If your dog has ever snapped or bitten, use a gate and speak with a qualified professional before inviting guests to meet them.
+
+## Introducing Other Dogs
+
+Choose one calm, friendly adult dog whose owner you trust, rather than a group. Start with a parallel walk: both dogs move in the same direction, far enough apart to stay relaxed. Over several walks, reduce the gap if both dogs remain loose and interested in their surroundings.
+
+Keep any greeting brief, then move on together. Avoid tight, face-to-face meetings on leash, because neither dog can easily move away. If the new friend will be living with you, follow our full plan for [introducing a new dog to your household](../introduce-new-dog-to-household/).
+
+## Safety and Daily Routine
+
+Newly adopted dogs may bolt when they are frightened, so plan for it:
+
+- Use a well-fitted harness and leash, and check gates and fences before letting your dog into the yard.
+- Keep an ID tag on your dog, and make sure the microchip details are up to date.
+- Hold off on off-leash time until recall is reliable in a fenced area.
+
+At home, regular times for meals, walks, and rest help the day feel predictable. Easy indoor activities, such as scent games and simple food puzzles, can build confidence on days when going outside is too much. If you want ideas for those, our [Brain Training for Dogs review](../brain-training-for-dogs-review/) covers a course of home games, along with its limits for dogs with severe anxiety.
+
 ## Common Mistakes
 
 - Hosting a "welcome home" gathering with lots of new people in the first week.

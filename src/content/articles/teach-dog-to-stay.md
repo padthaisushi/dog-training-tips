@@ -30,6 +30,66 @@ A truly reliable "stay" isn't taught in one session — it's built by training t
 
 Once stay is solid, the [place command](../teach-place-command/) builds on it with a mat your dog can relax on, and a reliable [recall](../teach-dog-to-come-when-called/) is the natural partner cue.
 
+## Before You Start: Position, Release, and Rewards
+
+Three small decisions make the stay clearer for your dog:
+
+- **Pick a comfortable position.** A sit is fine for short stays. For anything longer, a down is usually easier to hold, especially on a soft surface.
+- **Teach the release word first.** Say "free," then toss a treat a step away so your dog gets up to take it. After several repetitions, the word itself will mean "you can move now."
+- **Use calm rewards.** Place treats low, between your dog's front paws, instead of holding them up high. Your dog won't need to stand or stretch to reach them.
+
+Choose a quiet spot, and train when your dog has had a chance to stretch their legs and go outside.
+
+## A Sample Two-Week Plan
+
+Aim for a few minutes, once or twice a day. Move on only when the current step feels easy.
+
+1. **Days 1–3:** Stand right beside your dog. Reward after two or three seconds, then five, then ten. Release each time.
+2. **Days 4–6:** Mix the times up, so some stays are short and some are longer. This keeps your dog from guessing when the end is coming.
+3. **Days 7–9:** Take one step back and return right away. Add a second step when that is easy.
+4. **Days 10–12:** Step to the side, then walk partway around your dog. Many dogs find this harder than a step back.
+5. **Days 13–14:** Add one mild distraction, such as sitting in a chair, while you stay close.
+
+Plenty of dogs need longer than this, and that's fine.
+
+## What to Do When Your Dog Breaks the Stay
+
+Every dog gets up early at some point. How you respond matters more than the mistake:
+
+1. Stay calm and skip the scolding. Your dog may simply have misread the moment.
+2. Guide them back to the same spot without giving a treat.
+3. Ask again, but make it easier by standing closer or waiting for less time.
+4. Reward that easier success, release, and take a short break.
+
+If your dog breaks the stay twice in a row, the step is too hard. Drop back to a level where they succeed most of the time. Watch for early hints as well, such as shifting weight, leaning forward, or looking away. Rewarding just before those appear prevents many mistakes.
+
+## Teaching an Out-of-Sight Stay
+
+Leaving the room is a big jump, so build it gradually:
+
+- Start beside a doorway. Step out of view for a second, then come straight back and reward.
+- Repeat until your dog looks relaxed, and then add a second or two at a time.
+- Vary it. Sometimes step out and return at once, so the exercise doesn't always get harder.
+
+Practice this indoors only. If your dog whines, pants, or rushes after you whenever you leave, the problem may be worry about being alone rather than weak training. In that case, pause the exercise and read our [separation anxiety tips](../separation-anxiety-training-tips/).
+
+## Using Stay in Daily Life
+
+Short, real moments are the best practice once the basics are in place:
+
+- **Before meals:** Ask for a stay while you put the bowl down, then release.
+- **At the vet or groomer:** A calm stay makes waiting easier.
+- **When you drop something:** A stay keeps paws away while you clean up.
+- **During grooming at home:** Reward a few seconds of stillness while you brush.
+
+At the front door, combine the stay with a leash or a gate. Our guide to [stopping a dog from bolting out the door](../stop-dog-bolting-out-the-door/) explains that setup in detail.
+
+## Moving to New Places
+
+Dogs don't automatically apply a cue everywhere. A dog who holds a long stay in the kitchen may manage only a few seconds in the yard. Each time you change location, go back to short stays at close range, and rebuild from there. It usually goes faster the second time. Outdoors, keep your dog on a leash or long line, and stay well away from traffic.
+
+If you would like a ready-made order for exercises like this one, our comparison of [Brain Training for Dogs alternatives](../brain-training-for-dogs-alternatives/) covers both free and paid options.
+
 ## Common Mistakes
 
 - Increasing duration, distance, and distraction all at once, which usually causes the stay to collapse.

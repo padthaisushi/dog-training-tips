@@ -61,6 +61,16 @@ Door greetings are one of the hardest situations, so build them in layers:
 
 Giving your dog a long-lasting chew on the mat once guests are seated makes staying there much easier.
 
+## Taking the Mat to New Places
+
+Once "place" is reliable in one room, teach your dog that the cue travels with the mat:
+
+1. Move the mat to a different room and go back to easy repetitions, with short stays and frequent rewards.
+2. Try the yard or a porch, with your dog on a leash.
+3. Take the mat to a friend's quiet living room, and let your dog sniff around before you ask for anything.
+
+Expect shorter stays in each new spot at first. That's normal, and it doesn't mean the training has been lost. As your dog improves, replace some treats with other rewards, such as quiet praise, a chew, or being released to greet someone.
+
 ## Common Mistakes
 
 - Only practicing in calm, empty rooms and expecting instant reliability with guests at the door.

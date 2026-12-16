@@ -28,6 +28,59 @@ Name recognition is arguably the most important early skill — nearly every oth
 4. **Increase distraction gradually.** Once your puppy responds reliably at home, practice in the yard, then on walks, rewarding every response generously in each new environment.
 5. **Never pair the name with something negative.** Don't use your puppy's name right before a correction or something unpleasant (like nail trims) — this can create hesitation to respond over time.
 
+## Set Up Before You Start
+
+A few minutes of preparation makes the first sessions much easier:
+
+- **Agree on one name.** If one person says "Charlie," another says "Chuck," and the kids say "Charlie-bear," your puppy has three sounds to learn. Pick one version for training.
+- **Choose a tiny, soft treat.** Pea-sized pieces are enough. Your puppy should finish one in a second and look back for more.
+- **Pick a marker.** A short "yes!" works well, and so does a clicker. Our comparison of [marker words and clickers](../marker-words-vs-clickers/) can help you choose.
+- **Start in a boring room.** Put the toys away and turn off the TV, so you are the most interesting thing around.
+
+## Three Easy Name Games
+
+Games keep practice fun and stop the name from turning into a drill.
+
+1. **The look-away game.** Drop a treat on the floor. When your puppy finishes it and looks away, say the name once. Mark and reward the moment their head turns back to you.
+2. **Name ping-pong.** Two people sit a few steps apart and take turns saying the name. Whoever says it rewards your puppy for looking. Move farther apart as it gets easier.
+3. **The surprise call.** A few times a day, say the name when your puppy isn't expecting it, then reward the look with a treat, a toy, or a quick cuddle.
+
+Stop each game while your puppy still wants more.
+
+## A Simple First-Week Plan
+
+Use this as a guide, not a deadline. Repeat a day whenever your puppy needs it.
+
+- **Days 1–2:** Practice in one quiet room, with five easy repetitions at a time. Say the name when your puppy is already close to you.
+- **Days 3–4:** Move to other rooms. Say the name from a few steps away, and let each family member have a turn.
+- **Days 5–6:** Practice when something mildly interesting is happening, such as someone walking through the room. Try the yard or a quiet hallway too.
+- **Day 7:** Test it once or twice when your puppy is sniffing something dull. If they turn toward you, celebrate. If not, go back a step tomorrow.
+
+## What to Do When Your Puppy Doesn't Respond
+
+It will happen, and it isn't stubbornness. Usually the situation is just too hard right now. Instead of repeating the name, try this:
+
+1. Wait a moment, in case your puppy needs a second to finish sniffing.
+2. Make a different sound, such as a kissy noise or a pat on your leg, or take a few quick steps away.
+3. Reward your puppy for turning to you, even though you needed the extra help.
+4. Make the next repetition easier by moving closer or going somewhere quieter.
+
+If your puppy needs help several times in a row, they may be tired, full, or overexcited. A nap is often better than more practice.
+
+## Name First, Then the Cue
+
+Think of the name as "look at me," not "come here" or "stop that." Once your puppy turns to you, tell them what to do next: "Charlie… sit," or "Charlie… come." This keeps the name clear and gives every other cue a better start.
+
+It also helps to notice how you use the name on a difficult day. If it mostly comes out as a frustrated "Charlie, no!", your puppy may begin to tune it out or hesitate. Say what you want instead, such as "off" or "this way," and save the name for moments that end well.
+
+## Practicing With Kids and Visitors
+
+Children often love this exercise because it works quickly, but they also tend to repeat the name over and over. Give them a simple rule: say it once, then wait. An adult can hand out the treats, or children can drop them on the floor if your puppy is still nipping at fingers.
+
+With visitors, ask one person at a time to say the name and reward the look. Keep it short, stay close by, and let your puppy walk away when they have had enough.
+
+If you enjoy this kind of short, game-based practice, our [Brain Training for Dogs review](../brain-training-for-dogs-review/) looks at a course built around games, including who it doesn't suit.
+
 ## Common Mistakes
 
 - Overusing the name as background chatter, which dilutes its meaning as a specific cue.

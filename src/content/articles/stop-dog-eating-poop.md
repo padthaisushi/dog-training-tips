@@ -32,6 +32,71 @@ Nutrient deficiencies, malabsorption issues, or parasites can contribute to copr
 4. **Increase overall enrichment.** Some cases are linked to boredom or attention-seeking — more structured exercise and mental stimulation can reduce the drive.
 5. **Avoid punishment after the fact.** Since this typically happens quickly and discreetly, delayed punishment doesn't connect to the behavior and can add anxiety without solving the underlying issue.
 
+## What to Tell Your Vet
+
+If you book a check, a few notes will make the visit more useful. Write down:
+
+- When the behavior started, and whether it began suddenly
+- Whose stool your dog eats: their own, another dog's, the cat's, or wildlife's
+- What and how much you feed, including treats and chews
+- Any recent change in food, medication, or routine
+- Other signs, such as weight loss, loose stool, vomiting, or constant hunger
+
+Your vet may ask for a stool sample, so check when you book. Don't change your dog's diet or add supplements on your own in the meantime, because that can make it harder to see what is going on.
+
+## Teach a "Potty, Then Come to Me" Routine
+
+Cleaning up works best when your dog has something better to do while you do it. Teach a simple routine:
+
+1. Take your dog out on a leash, even in your own yard.
+2. Wait quietly while they go.
+3. The moment they finish, say "come" in a cheerful voice and take a few steps away.
+4. Give a really good treat right beside you, away from the stool.
+5. Ask for a sit, or toss a few treats in the grass behind you, while you pick up.
+
+After many repetitions, plenty of dogs start turning to their owner as soon as they finish. Keep the leash on until that is a steady habit. If the "come" part is shaky, work on [recall](../teach-dog-to-come-when-called/) separately.
+
+## Handling It on Walks
+
+Walks are harder because you can't clean up after every animal. A few habits help:
+
+- **Scan ahead.** Spot the problem before your dog does, and curve around it.
+- **Keep the leash short near trouble spots,** such as popular grassy corners, then give more freedom on clear ground.
+- **Reward passing by.** Say "leave it" early, then pay well when your dog moves on with you.
+- **Bring better treats than usual.** Dry kibble may not compete.
+
+If your dog grabs something anyway, stay calm and offer a trade. Chasing or prying their mouth open can teach them to swallow faster next time. Some dogs that scavenge constantly do well with a basket muzzle, introduced slowly with treats. Ask your vet or trainer how to fit one.
+
+## If You Also Have a Cat
+
+Cat litter is tempting for many dogs, and training alone rarely beats an open litter box. Change the setup instead:
+
+- Put the box behind a baby gate with a small gap or cat door that your dog can't fit through.
+- Use a room your cat can reach easily but your dog can't.
+- Scoop often, and use a bin with a tight lid.
+
+Whatever you choose, make sure your cat can still get in and out without being cornered. A cat who feels trapped may stop using the box. Litter can also be harmful if a dog swallows a lot of it, so call your vet if that happens.
+
+## If You Have a Puppy
+
+Puppies explore with their mouths, so some interest in stool is common. The goal is to prevent practice while they mature:
+
+- Go outside with your puppy every time, rather than sending them out alone.
+- Clean the crate or pen quickly after an accident, and avoid long stretches of confinement that make accidents likely.
+- Never rub your puppy's nose in a mess or scold them for it. That can teach a puppy to hide when they need to go.
+
+Our guide to [potty training a puppy](../potty-train-puppy-fast/) covers a schedule that leaves fewer messes to find.
+
+## How to Tell It's Working
+
+Progress here means fewer chances taken, not just fewer chances offered. Look for these signs over several weeks:
+
+1. Your dog finishes and turns to you without being called.
+2. They sniff a pile on a walk, then move on when you ask.
+3. You need fewer reminders in familiar places.
+
+Keep cleaning up even after things improve, since one unsupervised afternoon can bring the habit back. If you see no change after several weeks of steady routine, go back to your vet rather than simply waiting longer.
+
 ## Common Mistakes
 
 - Assuming it's purely a "gross habit" without ruling out nutritional or medical contributors.
