@@ -36,6 +36,63 @@ faqs:
 
 During the holidays, "leave it" pairs well with managing food at the table — see [how to stop a dog from begging for food](../stop-dog-begging-for-food/). If your dog stiffens or growls when you approach their things, start with our [resource guarding](../resource-guarding-in-dogs/) guide before practicing "drop it." A dog who can't eat something toxic is safer, but if your dog swallows chocolate, grapes, xylitol, medication, or anything else worrying, call your vet or a pet poison helpline right away.
 
+## Before You Start
+
+A few choices make both cues easier to learn:
+
+- **Use two kinds of reward.** Keep plain kibble for the item your dog should ignore and something tastier for the prize.
+- **Pick clear words.** "Leave it" and "drop it" are popular, but any two words that sound different will do. Ask everyone at home to use the same ones.
+- **Choose a quiet time.** A dog who is very hungry or overexcited will find it hard to think.
+- **Keep it short.** A few good repetitions are enough. Stop while your dog is still interested.
+
+Teach the cues in separate sessions at first, so your dog doesn't mix them up.
+
+## Take "Leave It" Out Into the Real World
+
+Dogs don't automatically apply a kitchen exercise to the sidewalk. Build up in stages:
+
+1. **Indoors on leash:** place a dull item on the floor and walk past at a distance. Say "leave it" once, and reward your dog for looking away from it.
+2. **A little closer:** pass the item with less space, but keep the leash loose.
+3. **In the yard:** use leaves, sticks, or a toy.
+4. **On a quiet street:** set up something safe in advance, such as a piece of kibble in a closed container.
+5. **On normal walks:** use the cue for real things, with a great reward ready.
+
+If your dog lunges for the item, you're too close. Add space and try again.
+
+## Games to Strengthen "Drop It"
+
+Play is one of the best ways to practice, because the reward is built in.
+
+- **Tug and release:** play for a few seconds, then let your arm go still and say "drop it." When your dog lets go, start the game again.
+- **Two-toy fetch:** hold a second toy. When your dog returns and drops the first, throw the second.
+- **Surprise swaps:** while your dog holds a safe toy, walk up, trade it for a treat, hand the toy back, and leave.
+
+The surprise swap matters most. It teaches your dog that a person coming closer is good news, not the end of the fun.
+
+## Fade the Treats Without Losing the Cue
+
+Early on, reward every success. Once your dog responds well in several places, begin to vary it. Sometimes give food, sometimes a game, and sometimes praise and permission to go and sniff.
+
+Keep paying well for the difficult moments. Walking away from a dropped sandwich is worth much more than ignoring a leaf. If your dog's response becomes slower, go back to rewarding each time for a few days.
+
+Make sure the food lure disappears early in "drop it" as well. Say the cue first, wait a second, then bring out the treat. Otherwise your dog may hold on until they see what you're offering.
+
+## If the Cue Isn't Working
+
+- **Your dog stares at the item and won't turn away.** It's too exciting. Use something more boring or move farther off.
+- **They only listen at home.** Practice in more places, starting with the quietest.
+- **They snatch things and run.** Stop chasing. Move away with a toy or treat, and keep tempting items out of reach for now.
+- **They swallow quickly when you approach.** Your dog may be worried about losing things. Pause the training and work on happy trades with low-value items.
+- **They let go but grab it again.** Toss the treat a few steps away, then pick up the item while they're busy.
+
+If impulse control is hard for your dog in general, our [Brain Training for Dogs review](../brain-training-for-dogs-review/) covers a game-based course that focuses on it, along with who shouldn't rely on it.
+
+## Have a Backup Plan for Emergencies
+
+No cue works every time, so prevention still comes first. Store medicines, sweets, and cleaning products where your dog can't reach them, use a trash can with a lid, and scan the ground ahead on walks.
+
+Save the numbers for your vet, the nearest emergency clinic, and a pet poison helpline in your phone. If your dog picks up something dangerous, offer your best trade straight away. If they've already swallowed it, call for advice immediately and have the packaging ready. Don't try to make your dog vomit unless a professional tells you to.
+
 ## Common Mistakes
 
 - Prying an item out of your dog's mouth by force, which can create guarding behavior over time. See our guide on [resource guarding](../resource-guarding-in-dogs/) if this is already an issue.

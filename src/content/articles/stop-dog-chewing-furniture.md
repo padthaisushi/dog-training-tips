@@ -37,6 +37,63 @@ Chewing itself is normal dog behavior — it's a natural stress reliever, jaw ex
 
 If the chewing only happens when your dog is left alone and centers on exits, read our guide to [separation anxiety training](../separation-anxiety-training-tips/). Teaching [leave it and drop it](../teach-leave-it-and-drop-it/) also gives you a calm way to interrupt chewing in the moment.
 
+## Work Out What Kind of Chewing It Is
+
+The right fix depends on the reason, so spend a few days looking for clues:
+
+- **What gets chewed?** Table legs may simply feel good on sore gums. Cushions and shoes carry your scent.
+- **When does it happen?** Chewing in the early evening often points to unused energy. Chewing soon after you leave may point to stress.
+- **Where is it?** Damage around doors and windows is different from damage to a chair in the living room.
+- **What else is going on?** A new home, a schedule change, or a visitor can make some dogs chew more.
+
+If an adult dog suddenly starts chewing, drools, or avoids hard food, ask your vet to check their teeth and general health.
+
+## Choose Chews Your Dog Actually Likes
+
+It's easy to buy one toy, see it ignored, and decide your dog prefers furniture. Try a small mix instead:
+
+- **Stuffable rubber toys** filled with part of your dog's meal. Freezing them makes them last longer.
+- **Softer toys** for puppies and seniors with sensitive mouths.
+- **Rope-style toys** for supervised play only, because loose strings can be swallowed.
+- **Food puzzles** for dogs who enjoy working things out.
+
+Notice whether your dog likes to gnaw, shred, or carry things, and choose toys to match. Keep a few out of sight and swap them every few days so they feel new.
+
+## Make the Right Choice Easy
+
+Set up the room so that a good chew is always closer than the chair leg.
+
+1. Put your dog's bed and toys near where the family sits.
+2. Use a pen or a gate to make a dog-safe area with nothing tempting inside.
+3. Hide or cover electrical cords, and keep batteries, medicines, and small objects out of reach.
+4. Attach a light leash when you're home and watching, so your dog can't wander off to chew unnoticed.
+5. Praise your dog whenever you see them chewing the right thing. This moment is easy to miss.
+
+## Teach a Calm Trade
+
+Chasing a dog who has stolen a cushion usually turns into a great game. Practice trading before you need it:
+
+1. Give your dog an ordinary toy.
+2. Show a treat and say "drop it."
+3. When they let go, give them the treat and then hand the toy back.
+4. Repeat with more interesting items over several days.
+
+If your dog stiffens, growls, or gulps things down when you come close, don't reach for the item. Read our guide to [resource guarding](../resource-guarding-in-dogs/) and consider asking a professional for help.
+
+## Give Freedom Back Slowly
+
+A dog who has behaved well for a few days isn't always ready for the whole house. Start with one room while you're there. Next, step out for a minute and come back. Then try a short errand, with the room tidied and a safe toy on the floor.
+
+If something gets chewed, don't treat it as a disaster. Go back to the last stage that worked and stay there longer. Young dogs often need this kind of support until they're fully grown.
+
+If you want a plan for using up mental energy along the way, our comparison of [Brain Training for Dogs alternatives](../brain-training-for-dogs-alternatives/) looks at free and paid ways to do it.
+
+## If Your Dog Swallows Something
+
+Wood splinters, foam, fabric, and small parts can cause serious trouble. Call your vet promptly if you think your dog has swallowed a piece of furniture or a toy. Don't wait for signs, and don't try to make your dog vomit unless a vet tells you to.
+
+Vomiting, refusing food, a painful belly, straining, or unusual tiredness after chewing are reasons to seek care right away. If your dog has bitten an electrical cord, turn off the power before you touch them, then contact a vet even if they seem fine.
+
 ## Common Mistakes
 
 - Punishing after the fact, which doesn't connect to the chewing itself and just adds unpredictability from your dog's perspective.

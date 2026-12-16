@@ -32,6 +32,56 @@ Behaviors reinforced on an unpredictable schedule (a dropped piece of food here,
 4. **Manage before you train.** If begging is deeply ingrained, use a gate or crate during meals for a few weeks while the "place" cue gets solid, then fade back to relying on the cue alone.
 5. **Keep feeding your dog on a normal schedule.** Begging isn't about hunger for most well-fed dogs — it's a learned response to food-adjacent situations, so restricting meals isn't the fix.
 
+## Teach the Mat Routine Before Mealtime
+
+It's hard for a dog to learn a new skill with dinner on the table. Practice first when there is no food around except your training treats:
+
+1. Put a mat or bed a few steps from the table.
+2. Lead your dog to it and reward them for lying down.
+3. Sit at the empty table for a few seconds, then go back and reward your dog for staying.
+4. Slowly stay seated for longer.
+5. Add plates and cutlery, then a snack for you, then a real meal.
+
+If your dog gets up, guide them back without scolding and make the next round shorter. Moving ahead too fast is a common reason this step fails.
+
+## What to Do in the Moment
+
+Even with good preparation, your dog will probably test the old habit. Decide on your response in advance so everyone does the same thing:
+
+- **Don't look, talk, or touch.** For many dogs, even "go away" counts as attention.
+- **Wait for a better choice.** The moment your dog turns away, sits back, or lies down, quietly drop a treat on the mat.
+- **Cue the mat once.** If your dog doesn't go, guide them there or use the gate. Avoid repeating the cue again and again.
+- **End calmly.** If your dog is too excited to settle, let them relax in another room with a chew. This is a break, not a punishment.
+
+## Expect It to Get Worse Before It Gets Better
+
+When begging stops working, many dogs try harder for a while. They may whine, paw, bark, or rest their head on your knee. It feels as if the plan is failing, but it's a common stage.
+
+This is the most important time to stay firm. If someone gives in now, your dog learns that louder begging works. If you know a meal will be difficult, such as a busy family dinner, use the gate from the start instead of hoping for the best.
+
+## Kids, Guests, and Other Soft Hearts
+
+Many begging problems have at least one secret supplier. Make it easy for everyone to follow the rule:
+
+- **Young children** drop food and may hand it over. Seat them away from your dog's path, and use a gate during their meals. This also keeps little fingers safe.
+- **Older kids** often enjoy being in charge of rewarding your dog on the mat.
+- **Guests** like having something they can do. Give them one treat to toss to the mat after the meal.
+- **Grandparents or roommates** who love sharing can save a plain, dog-safe bite for the dog's own bowl later.
+
+Ask people to check with you before giving any food, since some everyday human foods are toxic to dogs.
+
+## Begging Away From the Table
+
+The same habit can appear in other places: on the couch with a snack, in the kitchen while you cook, or beside your desk at lunch. Dogs don't always connect the rules between rooms, so practice in each one.
+
+In the kitchen, choose a spot outside the cooking area and reward your dog for staying there. This also keeps them away from hot pans and dropped knives. On the couch, use a bed nearby and the same cue you use at dinner. It's fine to share dog-safe food if you want to. Just put it in your dog's bowl after you've finished, so it never comes from your plate.
+
+## Meet the Need Behind the Habit
+
+A dog who has had a walk, some sniffing, and a little training finds it easier to rest during dinner. Feeding your dog before you sit down may help too, and so can a stuffed food toy on the mat. Count these extras as part of the day's food so your dog doesn't gain weight.
+
+If your dog has trouble settling in general, the problem may be bigger than mealtimes. Our comparison of [Brain Training for Dogs alternatives](../brain-training-for-dogs-alternatives/) covers free and paid ways to work on everyday manners at home.
+
 ## Common Mistakes
 
 - One household member "just this once" feeding from the table, resetting progress for everyone else.

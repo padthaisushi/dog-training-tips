@@ -37,6 +37,68 @@ Excess, unspent energy shows up as difficulty focusing, impulsivity, and a lower
 2. **Use structured activities as both exercise and training.** Fetch with a "drop it," or a sniff walk with recall practice, does double duty.
 3. **Don't over-rely on exercise alone to fix behavior problems.** A tired dog with poor impulse control still needs the underlying cues and skills taught directly — exercise supports training, it doesn't replace it.
 
+## Signs Your Dog Needs More, Less, or Different Activity
+
+Your dog's behavior at home is often a better guide than a step counter.
+
+**They may need more to do if they:**
+
+- Pace, whine, or pester you in the evening
+- Chew, dig, or raid the trash
+- Rush around the house after a normal walk
+
+**They may need less, or something gentler, if they:**
+
+- Lag behind or lie down on walks
+- Seem stiff after resting
+- Become wilder and more nippy as the day goes on
+
+That last sign often surprises people. Overtired dogs, puppies especially, can look as if they have too much energy. Try a quiet nap before adding another walk. If your dog is stiff, limping, or suddenly unwilling to move, see your vet.
+
+## Easy Ways to Add Mental Exercise
+
+You don't need special equipment. Try one of these each day:
+
+1. **Scatter feeding:** toss part of a meal in the grass or on a mat and let your dog sniff it out.
+2. **Find it:** hide a few treats around a room while your dog waits, then release them to search.
+3. **Towel roll:** roll some food in an old towel and let your dog unroll it while you watch.
+4. **Cue mix:** run through several cues your dog knows in a new order for two minutes.
+5. **New route:** take a different street and let your dog lead the sniffing.
+
+If your dog enjoys this kind of activity, our [Brain Training for Dogs review](../brain-training-for-dogs-review/) looks at a course built around games, including its weak points.
+
+## A Sample Weekday for Busy Owners
+
+A useful routine is one you can repeat. Here is an example to adjust for your own dog:
+
+- **Morning:** a walk with plenty of time to sniff, then breakfast in a puzzle feeder.
+- **Midday:** a potty break and a few minutes of "find it," by you, a neighbor, or a dog walker.
+- **After work:** the more active part of the day, such as a brisk walk or fetch, followed by a five-minute training session.
+- **Evening:** a chew on the mat and quiet time with the family.
+
+If one day goes wrong, don't try to make up for it with a huge outing. Steady activity through the week is easier on your dog's body than one exhausting weekend.
+
+## Adjust for Puppies, Seniors, and Flat-Faced Dogs
+
+- **Puppies** do best with short bursts of play, sniffing, and rest. Let them stop when they want to.
+- **Seniors** often still love going out, but may prefer two or three gentle walks to one long one. Soft ground can be kinder to sore joints.
+- **Flat-faced breeds,** such as Pugs and Bulldogs, can struggle to breathe and cool down. Keep activity light and avoid warm conditions.
+- **Dogs who are overweight or recovering** need a plan from your vet before you increase anything.
+
+Whatever your dog's age, build up slowly. A dog who has been resting all winter isn't ready for a long hike in the first warm week.
+
+## Stay Safe in Heat and Cold
+
+In hot weather, walk early or late, carry water, and test the pavement with the back of your hand. If it's too hot for you, it's too hot for paws. Heavy panting that doesn't ease, drooling, weakness, or confusion can be signs of heatstroke. Move your dog somewhere cool and call a vet immediately.
+
+In cold weather, small, thin-coated, and older dogs may need a coat and shorter trips. Wipe paws afterward. On days when going out isn't sensible, indoor games and training can fill much of the gap.
+
+## Teach the Off Switch
+
+Exercise gives your dog a chance to relax, but some dogs still need to learn how. After activity, help them come down: walk slowly for the last few minutes, offer water, then settle together in a quiet place. Reward your dog for lying down, breathing more slowly, or resting their head.
+
+Do this at about the same time each day. Soon the routine itself becomes a signal that the busy part is over. If you always respond to restlessness with another game, your dog may learn to ask for more and more, so mix active time with calm time from the beginning.
+
 ## Common Mistakes
 
 - Assuming one daily walk covers a high-energy breed's actual needs.

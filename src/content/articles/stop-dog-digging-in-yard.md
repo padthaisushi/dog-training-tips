@@ -35,6 +35,66 @@ Digging is rarely random — it's usually driven by boredom, instinct, temperatu
 4. **Supervise and interrupt early.** Catch your dog in the act, calmly redirect to the legal digging zone, and reward them for digging there instead.
 5. **Avoid punishment after the fact.** Scolding a dog for a hole dug an hour ago teaches nothing except to be wary of you — timing has to be immediate to mean anything, and even then, redirection works better than punishment.
 
+## Read the Holes for Clues
+
+Where and when your dog digs tells you a lot. Before changing anything, look at the pattern for a few days:
+
+- **Shallow pits in shade or damp soil:** probably a cool place to lie down.
+- **A line along the fence:** something interesting on the other side, or an attempt to get out.
+- **Several small holes or raised tunnels in the lawn:** your dog may be following an animal underground.
+- **Freshly planted beds:** soft soil and interesting smells, especially after you've been digging there yourself.
+- **Random holes after a long time outside alone:** often simple boredom.
+
+Write down the time, the weather, and how long your dog was out. A pattern usually appears quickly.
+
+## How to Build a Digging Pit Your Dog Will Use
+
+A legal digging spot only works if it is more fun than your flower bed.
+
+1. **Pick the right place.** Choose a shady corner, or a spot close to where your dog already digs.
+2. **Mark clear edges.** Use boards, logs, or a child's sandbox, so the area looks different from the rest of the yard.
+3. **Fill it with loose material.** Play sand or soft soil is easy to dig.
+4. **Bury easy treasures.** Let your dog watch you hide a toy or a treat just under the surface.
+5. **Celebrate digging there.** Praise your dog, and hide something new now and then.
+6. **Check it regularly.** Remove broken toys and waste, and cover the pit if cats use it.
+
+If you plan to dig down to make the pit, find out first whether there are buried pipes or cables in the area.
+
+## Protect the Garden While You Train
+
+Training takes time, so limit the damage in the meantime. Low fencing or raised beds can keep dogs away from new plants. Large, smooth stones around the base of a shrub make digging there less rewarding.
+
+Along a fence, you can lay paving stones at the base to make it harder to dig under. Fold away or cover any sharp wire edges so paws don't get hurt.
+
+Some common garden plants and mulches are harmful to dogs. Cocoa mulch is one example. Check what you have before giving your dog more freedom, and call your vet or a pet poison helpline if your dog eats something worrying.
+
+## Give Your Yard Time a Purpose
+
+For many dogs, a yard on its own isn't very entertaining. A few minutes outside together can do more than a long stretch alone. Try these ideas:
+
+- Scatter part of a meal in the grass and let your dog sniff it out.
+- Hide a toy and send your dog to find it.
+- Play fetch with a "drop it" between throws.
+- Practice a short [recall](../teach-dog-to-come-when-called/) from one side of the yard to the other.
+
+Bring your dog inside while they are still relaxed, rather than waiting until they start looking for something to do. If you like the idea of using games to tire your dog's brain, our [Brain Training for Dogs review](../brain-training-for-dogs-review/) looks at a course with a library of common problems, including digging, and who it doesn't suit.
+
+## What to Do When You Catch Your Dog Digging
+
+1. Stay calm, and don't run at your dog. Chasing can become a game.
+2. Call them in a cheerful voice, or make a kissy noise to get their attention.
+3. Walk together to the digging pit or pick up a toy.
+4. Reward them as soon as they dig in the right place or start to play.
+5. Ask yourself what was missing: exercise, shade, company, or supervision.
+
+If your dog goes straight back to the same hole, end yard time for now and try again later with a leash or long line on.
+
+## A Simple Two-Week Reset
+
+In the first week, go outside with your dog every time. Fill old holes, block the favorite spots, and introduce the digging pit. The aim is to give the old habit as few chances as possible.
+
+In the second week, stay outside but give your dog more room, and step in early with a cheerful call. If the pit is getting used and new holes are rare, try very short periods alone while you watch from a window. Go back a step whenever digging returns.
+
 ## Common Mistakes
 
 - Filling holes without addressing why the dog is digging, leading to repeat holes in new spots.

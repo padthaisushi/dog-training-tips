@@ -34,6 +34,65 @@ Avoid ignoring one dog to focus entirely on another, which can build frustration
 
 Bringing a new dog into the mix? Follow our step-by-step guide to [introducing a new dog to your household](../introduce-new-dog-to-household/). If one dog guards a bed, couch, or chew from the others, see [resource guarding in dogs](../resource-guarding-in-dogs/) and [stopping a dog from guarding the couch or bed](../stop-dog-guarding-couch-or-bed/).
 
+## A Daily Routine That Prevents Friction
+
+Dogs relax when they can predict what happens next. You don't need a strict timetable, just the same order most days:
+
+- **Morning:** potty break, then breakfast in separate spots. Pick up the bowls before the dogs mix again.
+- **Daytime:** a walk or play session, then quiet time on separate beds or behind a gate.
+- **Evening:** a few minutes of training for each dog, then chews in separate areas.
+- **Bedtime:** the same sleeping spots every night.
+
+If one part of the day always feels tense, change that part first. Often the fix is as simple as feeding one dog in another room.
+
+## Calm Doorways, Greetings, and Car Rides
+
+Tight spaces and exciting moments are where small scuffles tend to start. Slow them down:
+
+1. Ask each dog to sit or wait a few steps back from the door.
+2. Release one dog at a time by name, and reward the dog who is still waiting.
+3. Vary who goes first. What matters is that everyone waits calmly, not who leads.
+4. When you come home, keep your greeting quiet until all the dogs have settled.
+
+In the car, give each dog a separate crate or a secured space, so nobody is crowded when the car turns or stops.
+
+## How to Train One Dog While the Others Wait
+
+Training a single dog is easier when the others aren't pushing in for treats.
+
+1. Put the waiting dogs behind a gate or in another room with something to chew.
+2. Work with one dog for a few minutes, then swap.
+3. Once each dog knows a cue alone, practice with two dogs. Say the name first, then the cue: "Bella… sit."
+4. Reward the dog who responded, and also the dog who stayed put.
+
+A solid [place command](../teach-place-command/) is especially useful here, because each dog learns that their own mat is where good things happen.
+
+## Walking More Than One Dog
+
+Walking two dogs together only works well if each dog can walk politely alone. Practice separately first, and go back to solo walks if pulling returns. Our guide to [leash pulling](../leash-pulling-training-techniques/) covers the basics.
+
+When you do combine them, use separate leashes, choose quiet routes, and bring a helper for the first few walks if you can. If one dog barks or lunges at others, walk that dog alone while you work on it, because excitement spreads quickly from dog to dog.
+
+Solo walks are worth keeping even when group walks go well. They let a slow senior or a shy dog move at their own pace.
+
+## Reading Tension Before It Turns Into a Fight
+
+Trouble is often visible before any growling starts. Watch for:
+
+- A stiff body, a hard stare, or a raised, still tail
+- One dog blocking another from a door, a bed, or you
+- Freezing over a toy or a bowl
+- A dog who keeps turning away, licking their lips, or leaving the room
+- Play where one dog is always chased or pinned and can't take a break
+
+If you see these signs, calmly call the dogs apart and give each one something else to do. Avoid grabbing collars in a tense moment, since a startled dog may bite. Then look at what was nearby, and manage that item or space differently next time.
+
+## When You Can't Supervise
+
+Separate the dogs when you go out if they are new to each other, if there has been any recent tension, or if there is a big difference in size or strength. Closed doors, sturdy gates, or crates the dogs already like all work. Put chews and food toys away first.
+
+Plan for changes, too. A dog who is ill, in pain, or getting older may have less patience with a lively housemate, so give them a quiet place the others can't reach. If a dog who used to get along suddenly becomes irritable, ask your vet to check for a health problem before you assume it's about behavior.
+
 ## Common Mistakes
 
 - Assuming dogs will "work it out" without any household structure, which works for some pairs but creates ongoing tension in others.

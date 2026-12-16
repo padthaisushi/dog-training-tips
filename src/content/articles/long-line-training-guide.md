@@ -37,6 +37,68 @@ Look for lightweight, flat webbing or biothane material (rounded cord styles can
 - Watch for tangling around legs (yours and your dog's), and pause to reset if it happens.
 - Start in low-distraction, open spaces before using a long line anywhere near roads or other real hazards.
 
+## Safety Gear and Setup
+
+A long line is simple, but a running dog can pull it tight with a lot of force. Before each session:
+
+- **Check the harness.** It should fit snugly, with the line clipped to the back.
+- **Look over the line.** Replace it if the clip is bent or the material is frayed.
+- **Wear gloves and closed shoes.** Both protect you if the line slides quickly.
+- **Scan the area.** Avoid trees, benches, bikes, and crowds that the line could catch on.
+- **Keep children and other dogs clear.** A moving line can trip people or wrap around legs.
+
+Don't leave your dog unattended on a long line, and don't use it as a tie-out.
+
+## How to Hold and Manage the Line
+
+Line handling feels clumsy at first, so practice without your dog for a few minutes.
+
+1. Hold the end in one hand and gather the spare line in loose folds, not tight loops around your fingers.
+2. Use the other hand to let line out and take it in.
+3. Keep a gentle curve in the line. If it's always tight, your dog is just learning to pull.
+4. When your dog moves away quickly, walk with them and slow them down gradually. Don't plant your feet and wait for the jolt.
+5. When your dog comes back, gather the line as they approach so nobody steps on it.
+
+## Your First Three Sessions
+
+**Session one: get used to it.** Go somewhere quiet and dull. Let your dog sniff while you follow with a loose line. Reward them each time they look at you on their own.
+
+**Session two: easy check-ins.** Say your dog's name once when they aren't busy. When they turn, praise them and offer a treat close to your legs. Then send them off to sniff again.
+
+**Session three: short recalls.** Call from only a few steps away, and back up a little to make it fun. Reward generously, then release your dog. Going back to exploring is part of the prize, and it teaches them that coming to you doesn't end the fun.
+
+Keep each session short, and finish while your dog is still keen.
+
+## Add Distractions in Small Steps
+
+Once recalls are easy in a quiet place, make things harder one change at a time:
+
+- A new but quiet location
+- A person standing far away
+- A toy or some food on the ground, which your dog passes at a distance
+- Another calm dog on a leash, well away from you
+- A park at a busier time of day
+
+If your dog stops responding, you've probably moved too close or too fast. Increase the distance and try something easier. Changing the length of line, the place, and the distraction all at once makes it hard to tell what went wrong.
+
+## What to Do If Your Dog Ignores the Cue
+
+Avoid calling again and again, because the word soon becomes background noise.
+
+1. Call once, then wait a moment.
+2. If nothing happens, make a fun sound, crouch, or move away.
+3. If your dog is still stuck, walk up the line calmly, taking it in as you go, and guide them away from the distraction.
+4. Praise them when they turn, then ask for something easy.
+5. Make the next repetition simpler.
+
+Never scold your dog when they reach you, even if it took a long time. The last thing that happened was coming back, and you want that to feel good.
+
+## Letting the Line Drag, and Moving On
+
+In a safe, enclosed area, you can let the line trail on the ground once your dog responds well. If you need to stop them, step on the line instead of grabbing at it. Take care with small dogs, who can be jerked by a heavy clip, and watch for places where the line could snag.
+
+Next, try a shorter or lighter line, so there's less to remind your dog that it's there. Go back to the full setup in new places or after a few poor recalls. Follow local leash rules at every stage. Plenty of dogs, including some with a strong chase instinct, are safest on a line for life, and they can still have wonderful walks.
+
 ## Common Mistakes
 
 - Using a long line as a substitute for actual recall training, rather than a tool to build it.

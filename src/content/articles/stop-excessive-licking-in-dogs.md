@@ -40,6 +40,66 @@ If licking happens mostly when your dog is left alone, read our [separation anxi
 3. Reward the alternative behavior immediately.
 4. Address the root driver (boredom, anxiety, attention) so the urge decreases over time, not just the visible symptom.
 
+## Normal Licking or Too Much?
+
+There's no exact number of licks that counts as a problem. Look at the whole picture instead. Licking is more likely to be ordinary when it's brief, easy to interrupt, and tied to something obvious, such as grooming after a walk or cleaning up after a meal.
+
+It deserves a closer look when your dog:
+
+- Returns to the same spot again and again
+- Has trouble stopping, even for food or play
+- Wakes up at night to lick
+- Has damp, stained, red, or thinning fur in one area
+- Has started licking much more than usual
+
+If you notice any of these, book a vet visit before you begin training.
+
+## Keep a Simple Licking Log
+
+Notes help you and your vet see patterns that are easy to miss. For a week, write down:
+
+1. **When** it happens, including the time of day
+2. **What** your dog licks: paws, belly, floor, furniture, people, or the air
+3. **What happened just before,** such as a walk, a meal, a visitor, or you leaving
+4. **How long** it lasts and whether your dog can be distracted
+5. **Anything new:** food, treats, shampoo, cleaning products, or a change at home
+
+A short phone video is useful too, because your dog may not do it at the clinic. Film from a distance, so your attention doesn't change what your dog does. If your dog has sores or seems unwell, don't wait a week. Call your vet first.
+
+## What to Expect at the Vet
+
+Your vet will probably ask when the licking began, what your dog eats, and whether there is itching, stomach trouble, or stiffness. They may look at the skin, paws, ears, and mouth, and suggest further tests if needed. Bring your log and video.
+
+Until then, avoid putting human creams or home remedies on the skin. Your dog may lick them off, and some ingredients are harmful to dogs. Don't cover a sore with a bandage unless your vet tells you to. If your dog is hurting their skin, ask the clinic whether a cone or a recovery suit would help while you wait.
+
+## Reduce Stress at Home
+
+Once medical causes have been checked, look at your dog's day. Changes that seem small to us, such as a new work schedule, building noise, or a new pet, can unsettle some dogs.
+
+- Keep meals, walks, and bedtime at roughly regular times.
+- Offer a quiet resting place away from doors and foot traffic.
+- Add calm activities, such as sniffing on walks or searching for scattered food.
+- Give your dog a way to leave situations they find difficult, including busy gatherings.
+
+Make one change at a time, and keep up your log so you can see what helps.
+
+## Dogs That Lick People
+
+Licking hands and faces is often friendly, and it may also be a request for attention. If it's too much for you or your guests, teach a replacement:
+
+1. Before the licking starts, ask for a simple behavior, such as a sit or touching their nose to your hand.
+2. Reward with calm petting or a treat.
+3. If your dog licks anyway, quietly move your hand away or stand up.
+4. Return your attention as soon as the licking stops.
+
+Make sure everyone does the same. Keep dogs from licking open wounds, and take extra care around babies and anyone with a weakened immune system. Don't let your dog lick skin where you've used a cream or medicine, because some are dangerous for dogs to swallow.
+
+## What Not to Do
+
+Avoid shouting, tapping your dog's nose, or using bitter sprays on their skin without your vet's advice. These may stop the licking for a moment, but they don't remove the itch, pain, or worry behind it, and they can add stress.
+
+Also avoid following your dog around and interrupting every lick. Constant checking can make both of you tense. Focus on treatment, if your vet recommends it, and on building better days. If licking continues after those steps, go back to your vet and ask whether a referral to a behavior specialist makes sense.
+
 ## Common Mistakes
 
 - Assuming it's "just a habit" without ruling out a medical cause first, especially for paw or skin licking.
