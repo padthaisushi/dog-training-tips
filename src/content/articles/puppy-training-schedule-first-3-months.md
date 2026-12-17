@@ -71,7 +71,7 @@ Vet visits, nail trims, and baths are easier for a dog who learned early that be
 - Let your puppy sniff the brush or nail clippers, and reward without using them.
 - Clip on the collar, harness, and leash indoors, then take them off again.
 
-Go slowly enough that your puppy stays loose and wiggly. If they pull away, do less next time instead of holding on.
+Go slowly enough that your puppy stays loose and wiggly. If they pull away, do less next time instead of holding on. For an older dog who already dislikes trims, our step-by-step guide to [getting a dog used to nail trims](../get-dog-used-to-nail-trims/) breaks it into tiny steps.
 
 ## A Gentle Socialization Checklist
 

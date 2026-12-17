@@ -80,7 +80,7 @@ Short, real moments are the best practice once the basics are in place:
 - **Before meals:** Ask for a stay while you put the bowl down, then release.
 - **At the vet or groomer:** A calm stay makes waiting easier.
 - **When you drop something:** A stay keeps paws away while you clean up.
-- **During grooming at home:** Reward a few seconds of stillness while you brush.
+- **During grooming at home:** Reward a few seconds of stillness while you brush. (For nail trims, see [how to get a dog used to nail trims](../get-dog-used-to-nail-trims/).)
 
 At the front door, combine the stay with a leash or a gate. Our guide to [stopping a dog from bolting out the door](../stop-dog-bolting-out-the-door/) explains that setup in detail.
 
