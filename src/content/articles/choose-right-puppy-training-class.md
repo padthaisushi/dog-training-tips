@@ -72,7 +72,7 @@ If you're unsure, describe your puppy to the instructor and ask which class they
 
 Class prices vary widely by area and format, so compare what's included rather than the price alone. Look at the number of weeks, how long each session runs, the class size, and whether you can get help between sessions by email or a quick call. Some schools offer a make-up session if you miss a week.
 
-A cheaper class with a crowded room and no feedback is rarely a bargain. If cost or schedules make a class hard to manage, our [Brain Training for Dogs alternatives](../brain-training-for-dogs-alternatives/) guide compares classes with free guides, books, online courses and private trainers, including what each type usually costs.
+A cheaper class with a crowded room and no feedback is rarely a bargain. If cost or schedules make a class hard to manage, our [Brain Training for Dogs alternatives](../brain-training-for-dogs-alternatives/) guide compares classes with free guides, books, online courses and private trainers, including what each type usually costs. To work out your full total before you sign up, see our guide to [how much dog training costs](../how-much-does-dog-training-cost/).
 
 ## Making the Most of Any Class
 

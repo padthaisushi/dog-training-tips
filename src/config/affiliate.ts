@@ -71,7 +71,7 @@ export const affiliateOffers: Record<string, AffiliateOffer> = {
       price: "$67 one-time payment",
       priceShort: "$67 one-time",
       guarantee: "60-day money-back, via ClickBank",
-      priceChecked: "2026-12-14",
+      priceChecked: "2026-12-17",
       checkedWhere: "the official sales page",
       unusedNote: "Research-based review: we haven't worked through the paid course with our own dog.",
       altLead: "Want a structured course instead?",

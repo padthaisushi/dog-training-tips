@@ -36,6 +36,11 @@ SITES = {
                 "A calm, no-confrontation plan to reduce space guarding",
                 "5-step safe plan",
             ),
+            "how-much-does-dog-training-cost": (
+                "What Does Dog Training Really Cost?",
+                "Classes vs private lessons vs online - what you pay for, and how to compare",
+                "Work out your real total",
+            ),
             "teach-place-command": (
                 "Teach Your Dog 'Place'",
                 "\"Go to your bed\" step by step - from mat to doorbell",

@@ -131,7 +131,7 @@ A course like Brain Training for Dogs is worth considering if:
 2. **Name your main goal.** One problem points to free guides. Several everyday issues point to a structured course or class.
 3. **Be honest about how you learn.** Video, reading, a plan to follow, or a person watching.
 4. **Check the methods.** Whatever you choose, look for reward-based training. Skip anything built on shock, prong, or "dominance" ideas.
-5. **Combine options.** Many owners do best with a course or free guides at home plus a class or a private session for the hard parts.
+5. **Combine options.** Many owners do best with a course or free guides at home plus a class or a private session for the hard parts. Our guide to [dog training costs](../how-much-does-dog-training-cost/) shows how to compare the full price of each.
 
 ## How We Compared Them
 

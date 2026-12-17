@@ -24,7 +24,7 @@ export interface ReviewData {
 export const reviews: Record<string, ReviewData> = {
   btfd: {
     product: "Brain Training for Dogs",
-    priceChecked: "2026-12-14",
+    priceChecked: "2026-12-17",
     price: "$67 one-time (no monthly fee mentioned on the sales page)",
     guarantee: "60-day money-back guarantee, processed by ClickBank",
     bestFor: "Owners of a healthy, generally friendly dog who want a game-based plan for focus, impulse control, and everyday manners",
