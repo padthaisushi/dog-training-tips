@@ -86,6 +86,16 @@ SITES = {
                 "What to teach first, how to split the time, and what to do when you can't train",
                 "Plan for busy owners",
             ),
+            "mental-stimulation-for-dogs": (
+                "Easy Brain Games for a Bored Dog",
+                "Six kinds of brain games, and how to make them harder",
+                "Ideas for a bored dog",
+            ),
+            "get-dog-used-to-nail-trims": (
+                "Calm Nail Trims, One Nail at a Time",
+                "Get your dog used to clippers, one small step at a time",
+                "Step-by-step plan",
+            ),
         },
     },
     "woodworking-projects-guide": {

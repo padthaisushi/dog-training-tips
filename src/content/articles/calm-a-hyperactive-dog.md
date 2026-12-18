@@ -41,6 +41,8 @@ These need little space or equipment and suit cold or rainy days. Keep each one 
 - **Short trick sessions.** Spend two or three minutes on something new — a nose touch to your hand, a spin, or "place." Learning new things is mental work.
 - **Tug with rules.** Tug is fine for many dogs if you start and end it with a cue, ask for a "drop" now and then, and pause the game if teeth touch skin.
 
+For more ideas, and how to make these games harder step by step, see our guide to [mental stimulation for dogs](../mental-stimulation-for-dogs/).
+
 ## How to Reward Calm (Capturing)
 
 Calm behavior is easy to miss because a quiet dog doesn't ask for attention. To build it:

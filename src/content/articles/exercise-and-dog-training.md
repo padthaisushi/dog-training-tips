@@ -65,6 +65,8 @@ You don't need special equipment. Try one of these each day:
 4. **Cue mix:** run through several cues your dog knows in a new order for two minutes.
 5. **New route:** take a different street and let your dog lead the sniffing.
 
+Our guide to [mental stimulation for dogs](../mental-stimulation-for-dogs/) covers more kinds of brain games, safe homemade puzzles and a simple weekly rotation.
+
 If your dog enjoys this kind of activity, our [Brain Training for Dogs review](../brain-training-for-dogs-review/) looks at a course built around games, including its weak points.
 
 ## A Sample Weekday for Busy Owners
