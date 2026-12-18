@@ -34,7 +34,7 @@ If one person allows jumping on the couch and another doesn't, or a cue word cha
 
 Long sessions lead to frustration for both ends of the leash, especially with puppies or easily distracted dogs.
 
-**Fix:** Keep sessions to 5–10 minutes, and end on a successful repetition rather than pushing until your dog disengages.
+**Fix:** Keep sessions to 5–10 minutes, and end on a successful repetition rather than pushing until your dog disengages. Short on time? See [how to fit training into a busy day](../dog-training-for-busy-owners/).
 
 ## 4. Skipping the Basics Under Distraction
 

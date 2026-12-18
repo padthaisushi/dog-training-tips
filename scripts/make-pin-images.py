@@ -81,6 +81,11 @@ SITES = {
                 "Free videos, books, classes, and private trainers compared",
                 "Comparison table inside",
             ),
+            "dog-training-for-busy-owners": (
+                "10-Minute Dog Training for Busy Days",
+                "What to teach first, how to split the time, and what to do when you can't train",
+                "Plan for busy owners",
+            ),
         },
     },
     "woodworking-projects-guide": {

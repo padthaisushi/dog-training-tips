@@ -51,7 +51,7 @@ A realistic first month with a new puppy or dog might look like this:
 - **Week 3:** Short recall games, a first "stay" of a few seconds, and practice in one new, quiet place.
 - **Week 4:** The same cues with mild distractions, short walks with stop-and-go leash work, and calm greetings at the door.
 
-Most dogs won't be "finished" with anything after a month. The aim is steady progress in short daily sessions.
+Most dogs won't be "finished" with anything after a month. The aim is steady progress in short daily sessions. If your days are packed, our guide to [dog training for busy owners](../dog-training-for-busy-owners/) shows how to split about 10 minutes across your routine.
 
 ## Signs Training Is on Track
 
